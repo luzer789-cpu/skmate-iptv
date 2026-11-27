@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="content_search_channels">Пошук каналів…</string>
+    <string name="content_search_movies">Пошук фільмів…</string>
+    <string name="content_search_series">Пошук серіалів…</string>
+    <string name="settings_motion_menu">Плавні переходи</string>
+    <string name="settings_motion_menu_desc">Бокове меню, відкриття каналу та панелі поверх зображення рухаються плавно або змінюються миттєво</string>
+    <string name="settings_motion_speed">Швидкість анімації</string>
+    <string name="settings_motion_speed_desc">Наскільки швидко рухаються меню та плеєр</string>
+    <string name="motion_smooth">Плавно</string>
+    <string name="motion_instant">Миттєво</string>
+    <string name="motion_speed_fast">Швидко</string>
+    <string name="motion_speed_normal">Звичайно</string>
+    <string name="motion_speed_slow">Повільно</string>
+    <string name="settings_update_auto">Встановлювати оновлення автоматично</string>
+    <string name="settings_update_auto_desc">Нова версія завантажується та встановлюється самостійно</string>
+    <string name="settings_update_every">Перевіряти оновлення</string>
+    <string name="settings_update_every_desc">Як часто телевізор перевіряє наявність нової версії, поки увімкнений</string>
+    <string name="update_every_start">Під час запуску</string>
+    <string name="update_every_6h">Кожні 6 годин</string>
+    <string name="update_every_day">Раз на день</string>
+    <string name="settings_update_window">Коли встановлювати</string>
+    <string name="settings_update_window_desc">У будь-який час або лише вночі з 02:00 до 06:00</string>
+    <string name="update_window_any">У будь-який час</string>
+    <string name="update_window_night">Вночі</string>
+    <string name="about_social_chat">Чат SkMate IPTV: новини та допомога</string>
+    <string name="about_social_qr_body">Наведіть камеру телефону, щоб відкрити посилання.</string>
+    <string name="about_social_telegram">Автор</string>
+    <string name="about_social_code">Вихідний код</string>
+    <string name="about_social_x">Новини проєкту</string>
+</resources>
