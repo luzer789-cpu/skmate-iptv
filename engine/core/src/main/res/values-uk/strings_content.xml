@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <plurals name="content_downloading_items">
+        <item quantity="one">Завантажується <xliff:g id="count">%1$d</xliff:g> елемент</item>
+        <item quantity="few">Завантажуються <xliff:g id="count">%1$d</xliff:g> елементи</item>
+        <item quantity="many">Завантажується <xliff:g id="count">%1$d</xliff:g> елементів</item>
+        <item quantity="other">Завантажується <xliff:g id="count">%1$d</xliff:g> елементів</item>
+    </plurals>
+    <plurals name="content_queued_items">
+        <item quantity="one">У черзі <xliff:g id="count">%1$d</xliff:g> елемент</item>
+        <item quantity="few">У черзі <xliff:g id="count">%1$d</xliff:g> елементи</item>
+        <item quantity="many">У черзі <xliff:g id="count">%1$d</xliff:g> елементів</item>
+        <item quantity="other">У черзі <xliff:g id="count">%1$d</xliff:g> елементів</item>
+    </plurals>
+    <plurals name="content_paused_items">
+        <item quantity="one">Призупинено <xliff:g id="count">%1$d</xliff:g> елемент</item>
+        <item quantity="few">Призупинено <xliff:g id="count">%1$d</xliff:g> елементи</item>
+        <item quantity="many">Призупинено <xliff:g id="count">%1$d</xliff:g> елементів</item>
+        <item quantity="other">Призупинено <xliff:g id="count">%1$d</xliff:g> елементів</item>
+    </plurals>
+    <string name="content_genre_action">Бойовик</string>
+    <string name="content_genre_adult">Для дорослих</string>
+    <string name="content_genre_anime">Аніме</string>
+    <string name="content_genre_comedy">Комедія</string>
+    <string name="content_genre_documentary">Документальне кіно</string>
+    <string name="content_genre_drama">Драма</string>
+    <string name="content_genre_entertainment">Розваги</string>
+    <string name="content_genre_horror">Жахи</string>
+    <string name="content_genre_kids">Дитяче</string>
+    <string name="content_genre_movies">Фільми</string>
+    <string name="content_genre_music">Музика</string>
+    <string name="content_genre_news">Новини</string>
+    <string name="content_genre_other">Інше</string>
+    <string name="content_genre_religious">Релігія</string>
+    <string name="content_genre_romance">Мелодрама</string>
+    <string name="content_genre_scifi">Фантастика</string>
+    <string name="content_genre_series">Серіали</string>
+    <string name="content_genre_sport">Спорт</string>
+    <string name="content_exit_owntv">Вийти зі SkMate IPTV?</string>
+    <string name="content_exit_confirmation">Закрити додаток?</string>
+    <string name="content_restore_incomplete_title">Відновлення не завершено</string>
+    <string name="content_restore_incomplete_message">Додаток закрився під час відновлення <xliff:g id="description">%1$s</xliff:g>, тому частина даних могла не відновитися. Нічого не було видалено — запустіть те саме відновлення знову в розділі «Налаштування → Резервне копіювання та відновлення», щоб відновити решту.</string>
+    <string name="content_playlist_picker_title">Показати плейлист</string>
+    <string name="content_avatar_picker_title">Виберіть аватар</string>
+    <string name="content_category_browser_title">Категорії</string>
+    <string name="content_channel_overlay_title">Канали</string>
+    <string name="content_live_now">Зараз в ефірі</string>
+    <string name="content_live_next">Далі в ефірі</string>
+    <string name="content_archive_playing">Відтворюється</string>
+    <string name="content_archive_then">Потім</string>
+    <string name="content_clock_programme">Час передачі</string>
+    <string name="content_clock_current">Поточний час</string>
+    <string name="content_media_overview">Опис</string>
+    <string name="content_media_cast">У ролях</string>
+    <string name="content_media_press_back">Натисніть «Назад», щоб закрити</string>
+    <string name="content_add_favourite">Додати до обраного</string>
+    <string name="content_remove_favourite">Видалити з обраного</string>
+    <string name="content_mark_watched">Позначити як переглянуте</string>
+    <string name="content_mark_unwatched">Позначити як непереглянуте</string>
+    <string name="content_move">Перемістити</string>
+    <string name="content_category_restore_playlist">Відновити за замовчуванням</string>
+    <string name="content_category_restore_custom">Відновити за замовчуванням</string>
+    <string name="content_category_restore_question">Що відбудеться:</string>
+    <plurals name="content_category_restore_hidden">
+        <item quantity="one">Знову буде показано <xliff:g id="count">%1$d</xliff:g> прихований елемент</item>
+        <item quantity="few">Знову буде показано <xliff:g id="count">%1$d</xliff:g> приховані елементи</item>
+        <item quantity="many">Знову буде показано <xliff:g id="count">%1$d</xliff:g> прихованих елементів</item>
+        <item quantity="other">Знову буде показано <xliff:g id="count">%1$d</xliff:g> прихованих елементів</item>
+    </plurals>
+    <plurals name="content_category_restore_moved">
+        <item quantity="one">Повернеться <xliff:g id="count">%1$d</xliff:g> переміщений елемент</item>
+        <item quantity="few">Повернуться <xliff:g id="count">%1$d</xliff:g> переміщені елементи</item>
+        <item quantity="many">Повернеться <xliff:g id="count">%1$d</xliff:g> переміщених елементів</item>
+        <item quantity="other">Повернеться <xliff:g id="count">%1$d</xliff:g> переміщених елементів</item>
+    </plurals>
+    <string name="content_category_restore_order">Ваш порядок буде скинуто</string>
+    <string name="content_category_restore_nothing">Категорія вже у вихідному стані плейлиста</string>
+    <string name="content_move_to_category">Перемістити до категорії…</string>
+    <string name="content_remove_from_category">Видалити з цієї категорії</string>
+    <string name="content_download">Завантажити</string>
+    <string name="content_download_all_episodes">Завантажити всі серії</string>
+    <string name="content_play">Відтворити</string>
+    <string name="content_favorited">В обраному</string>
+    <string name="content_favorite">В обране</string>
+    <string name="content_seasons">Сезони</string>
+    <string name="content_episodes">Серії</string>
+    <string name="content_oldest_first">Спочатку старі</string>
+    <string name="content_newest_first">Спочатку нові</string>
+    <string name="content_play_external">Відтворити у зовнішньому плеєрі</string>
+    <string name="content_delete_subtitles">Видалити субтитри OpenSub</string>
+    <string name="content_tmdb_details">Відомості TMDB</string>
+    <string name="content_play_trailer">Відтворити трейлер</string>
+    <string name="content_refetch_tmdb">Повторно завантажити відомості TMDB</string>
+    <string name="content_set_tmdb_name">Задати назву для TMDB</string>
+    <string name="content_close">Закрити</string>
+    <string name="content_rename_hint">Лише для цього профілю. Залиште поле порожнім, щоб відновити початкову назву.</string>
+    <string name="content_no_movies_here">Тут немає фільмів.</string>
+    <string name="content_no_series_here">Тут немає серіалів.</string>
+    <string name="content_no_episodes">Немає доступних серій.</string>
+    <string name="content_episodes_load_failed">Серії не завантажилися (<xliff:g id="reason">%1$s</xliff:g>)</string>
+    <string name="content_no_movies_found">За запитом «<xliff:g id="query">%1$s</xliff:g>» фільмів не знайдено</string>
+    <plurals name="content_count_movies">
+        <item quantity="one"><xliff:g id="category">%1$s</xliff:g> (<xliff:g id="count">%2$d</xliff:g> фільм)</item>
+        <item quantity="few"><xliff:g id="category">%1$s</xliff:g> (<xliff:g id="count">%2$d</xliff:g> фільми)</item>
+        <item quantity="many"><xliff:g id="category">%1$s</xliff:g> (<xliff:g id="count">%2$d</xliff:g> фільмів)</item>
+        <item quantity="other"><xliff:g id="category">%1$s</xliff:g> (<xliff:g id="count">%2$d</xliff:g> фільмів)</item>
+    </plurals>
+    <string name="content_provider">Постачальник</string>
+    <string name="content_provider_name">Постачальник: %1$s</string>
+    <string name="content_no_series_found">За запитом «<xliff:g id="query">%1$s</xliff:g>» серіалів не знайдено</string>
+    <string name="content_reorder_movie">Змінити порядок фільму</string>
+    <string name="content_reorder_series">Змінити порядок серіалу</string>
+    <string name="content_already_downloaded">Уже завантажено — перевірте меню «Завантаження».</string>
+    <string name="content_refetching_tmdb">Повторне завантаження відомостей TMDB…</string>
+    <string name="content_researching_tmdb">Повторний пошук у TMDB…</string>
+    <string name="content_duration_hours"><xliff:g id="hours">%1$d</xliff:g> год <xliff:g id="minutes">%2$d</xliff:g> хв</string>
+    <string name="content_duration_minutes"><xliff:g id="minutes">%1$d</xliff:g> хв</string>
+    <string name="content_rating">★ <xliff:g id="rating">%1$.1f</xliff:g></string>
+    <string name="content_metadata_separator">"  •  "</string>
+    <string name="content_season_episode">Сезон <xliff:g id="season">%1$d</xliff:g> · Серія <xliff:g id="episode">%2$d</xliff:g></string>
+    <string name="content_season_episode_title">Сезон <xliff:g id="season">%1$d</xliff:g> · Серія <xliff:g id="episode">%2$d</xliff:g> <xliff:g id="title">%3$s</xliff:g></string>
+    <string name="content_season">Сезон <xliff:g id="season">%1$d</xliff:g></string>
+    <string name="content_no_epg">Немає даних EPG</string>
+    <string name="content_live_day_time_range"><xliff:g id="day">%1$s</xliff:g> <xliff:g id="start">%2$s</xliff:g> – <xliff:g id="stop">%3$s</xliff:g></string>
+    <string name="content_catchup">Архів</string>
+    <string name="content_play_external_short">Відтворити у зовнішньому плеєрі</string>
+    <string name="content_rename">Перейменувати</string>
+    <string name="content_rename_channel">Перейменувати канал</string>
+    <string name="content_reorder_channel">Змінити порядок каналу</string>
+    <string name="content_hide_channel">Приховати канал</string>
+    <string name="content_remove_history">Видалити з історії</string>
+    <string name="content_no_channels_here">Тут немає каналів.</string>
+    <string name="content_no_channels_found">За запитом «<xliff:g id="query">%1$s</xliff:g>» каналів не знайдено</string>
+    <string name="content_match_epg">Зіставити EPG</string>
+    <string name="content_catchup_title">Архів · <xliff:g id="channel">%1$s</xliff:g></string>
+    <string name="content_rewind_at">Перемотування · <xliff:g id="time">%1$s</xliff:g></string>
+    <string name="content_catchup_prompt">Виберіть нещодавню телепередачу, щоб переглянути її з початку.</string>
+    <string name="content_catchup_empty">Поки немає нещодавніх даних програми передач для цього каналу — переконайтеся, що його EPG зіставлено (натисніть і утримуйте канал або виберіть «Зіставити EPG»).</string>
+    <string name="content_catchup_jump">Повернутися до…</string>
+    <string name="content_catchup_jump_prompt">Виберіть час, із якого почати перегляд. Телепрограма не потрібна.</string>
+    <string name="content_catchup_jump_exact">Вибрати точний час…</string>
+    <string name="content_catchup_jump_hint">Натисніть OK на дні, годині або хвилині, змініть значення стрілками вгору та вниз, а потім натисніть OK ще раз.</string>
+    <string name="content_epg_match_prompt">Виберіть канал програми передач для «<xliff:g id="channel">%1$s</xliff:g>».</string>
+    <string name="content_epg_match_prompt_current">Виберіть канал програми передач для «<xliff:g id="channel">%1$s</xliff:g>». Поточне зіставлення: <xliff:g id="match">%2$s</xliff:g></string>
+    <string name="content_search_guide_channels">Пошук каналів програми передач…</string>
+    <string name="content_no_epg_data">Даних EPG поки немає — додайте джерело EPG у налаштуваннях.</string>
+    <string name="content_no_guide_channels">Немає каналів програми передач, що відповідають запиту «<xliff:g id="query">%1$s</xliff:g>».</string>
+    <string name="content_clear_match">Видалити зіставлення</string>
+    <string name="content_live_time_range_plain"><xliff:g id="start">%1$s</xliff:g> – <xliff:g id="stop">%2$s</xliff:g></string>
+    <string name="content_category_favorites">Обране</string>
+    <string name="content_category_history">Історія</string>
+    <string name="content_category_all_channels">Усі канали</string>
+    <string name="content_category_all_movies">Усі фільми</string>
+    <string name="content_category_all_series">Усі серіали</string>
+    <string name="content_add_source">Додати джерело</string>
+    <string name="content_preview_select_channel">Виберіть канал, щоб переглянути його тут.</string>
+    <string name="content_offline_banner">Немає інтернету</string>
+    <string name="content_subtitle_select_file">Виберіть локальний файл субтитрів</string>
+    <string name="content_subtitle_load_failed">Не вдалося завантажити файл субтитрів.</string>
+    <string name="content_all_playlists">Усі плейлисти</string>
+    <string name="content_search_categories">Пошук категорій…</string>
+    <string name="content_action_resume">Продовжити</string>
+    <string name="content_action_play">Відтворити</string>
+    <string name="content_action_last_channel">Останній канал</string>
+    <string name="content_progress_percent"><xliff:g id="percent">%1$d</xliff:g>%%</string>
+    <string name="content_live_time_range"><xliff:g id="start">%1$s</xliff:g> – <xliff:g id="end">%2$s</xliff:g></string>
+    <string name="content_live_time_remaining"><xliff:g id="end">%1$s</xliff:g> · залишилося <xliff:g id="minutes">%2$d</xliff:g> хв</string>
+    <string name="content_downloads_title">Завантаження</string>
+    <string name="content_downloads_empty">Завантажень поки немає. Відкрийте фільм або серію й натисніть «Завантажити».</string>
+    <string name="content_downloads_options">Параметри завантажень</string>
+    <string name="content_downloads_storage_free">Вільно <xliff:g id="free">%1$s</xliff:g> ГБ із <xliff:g id="total">%2$s</xliff:g> ГБ</string>
+    <string name="content_storage_internal">Внутрішнє сховище</string>
+    <string name="content_storage_removable">Знімне сховище</string>
+    <string name="content_storage_app">Сховище додатка (дозвіл не потрібен)</string>
+    <string name="content_storage_choose_folder">Вибрати іншу папку…</string>
+    <string name="content_storage_chosen_folder">Вибрана папка</string>
+    <string name="content_storage_folder_lost">Папка недоступна</string>
+    <string name="content_storage_folder_fallback">Папка завантажень зараз недоступна, тому завантаження зберігаються у власній папці SkMate IPTV, доки вона не стане знову доступною.</string>
+    <string name="content_downloads_queued">У черзі…</string>
+    <string name="content_downloads_failed_group">З помилками</string>
+    <string name="content_downloads_play">Відтворити</string>
+    <string name="content_downloads_external">Зовнішній плеєр</string>
+    <string name="content_downloads_pause">Призупинити</string>
+    <string name="content_downloads_group_downloading">Завантажується</string>
+    <string name="content_downloads_group_on_tv">На цьому телевізорі</string>
+    <string name="content_downloads_group_on_phone">На цьому телефоні</string>
+    <string name="content_downloads_ready_short">Готово</string>
+    <string name="content_downloads_ready">Можна дивитися</string>
+    <string name="content_downloads_paused">Призупинено</string>
+    <string name="content_downloads_file_missing">Файл відсутній: його більше немає на накопичувачі</string>
+    <string name="content_downloads_reason_account_busy">Обліковий запис зайнятий: з\'єднання використовує інший потік</string>
+    <string name="content_downloads_reason_refused">Сервер відхилив посилання</string>
+    <string name="content_downloads_reason_not_found">На сервері більше немає цього файлу</string>
+    <string name="content_downloads_reason_server_error">Помилка сервера</string>
+    <string name="content_downloads_reason_http">Сервер не надіслав файл</string>
+    <string name="content_downloads_reason_connection_lost">З\'єднання втрачено</string>
+    <string name="content_downloads_reason_folder">Папка завантажень недоступна</string>
+    <string name="content_downloads_reason_no_space">Недостатньо місця</string>
+    <string name="content_downloads_reason_too_large">Занадто великий для цього накопичувача: він не підтримує файли понад 4 ГБ. Виберіть іншу папку завантажень або відформатуйте накопичувач у exFAT</string>
+    <string name="content_downloads_reason_waiting_watching">Очікування: розпочнеться, коли ви припините перегляд</string>
+    <string name="content_downloads_reason_paused_watching">Призупинено, поки ви дивитеся</string>
+    <string name="content_downloads_reason_with_code"><xliff:g id="reason">%1$s</xliff:g> (HTTP <xliff:g id="code">%2$d</xliff:g>)</string>
+    <string name="content_download_watch_title">Цей плейлист дозволяє лише один потік</string>
+    <string name="content_download_watch_body">Його використовувало завантаження з <xliff:g id="playlist">%1$s</xliff:g>, тому його поки призупинено. Дивитися чи закрити плеєр і продовжити завантаження?</string>
+    <string name="content_download_watch_watch">Призупинити завантаження й дивитися</string>
+    <string name="content_download_watch_keep">Продовжити завантаження</string>
+    <string name="content_download_watch_remember">Більше не запитувати</string>
+    <string name="content_download_watch_setting">Перегляд під час завантаження</string>
+    <string name="content_download_watch_setting_description">Для плейлистів з одним потоком: що відбувається із завантаженням, коли ви починаєте відтворення.</string>
+    <string name="content_download_watch_ask">Запитувати щоразу</string>
+    <string name="content_download_watch_pause">Призупинити завантаження</string>
+    <string name="content_downloads_starts_after">У черзі · почнеться після «<xliff:g id="title">%1$s</xliff:g>»</string>
+    <string name="content_downloads_speed"><xliff:g id="size">%1$s</xliff:g> МБ/с</string>
+    <string name="content_epg_create_profile">Створіть профіль, щоб бачити програму передач.</string>
+    <string name="content_epg_filter_hides_all">Поточний фільтр приховує всі канали. Змініть сортування, щоб побачити телепрограму.</string>
+    <string name="content_epg_add_playlist">Додайте плейлист, щоб бачити програму передач.</string>
+    <string name="content_epg_no_channels_query">За запитом «<xliff:g id="query">%1$s</xliff:g>» каналів програми передач не знайдено.</string>
+    <string name="content_epg_mismatched_ids">Дані програми передач збережено, але ідентифікатори її каналів не збігаються з ідентифікаторами EPG ваших каналів — можливо, це джерело EPG призначене для іншого набору каналів постачальника.</string>
+    <string name="content_epg_catchup_unavailable">Архів для цього каналу недоступний.</string>
+    <string name="content_epg_matched_no_programmes">Зіставлення виконано, але у джерелі EPG поки немає поточних телепередач для цього каналу програми передач.</string>
+    <string name="content_epg_add_playlist_first">Спочатку додайте плейлист.</string>
+    <string name="content_epg_no_match_data">Поки немає даних EPG для зіставлення.</string>
+    <string name="content_epg_all_matched">Усі канали вже зіставлено.</string>
+    <string name="content_epg_no_match">Для «<xliff:g id="channel">%1$s</xliff:g>» не знайдено відповідності EPG — спробуйте вибрати її вручну.</string>
+    <plurals name="content_epg_auto_matched_applied">
+        <item quantity="one">Автоматично зіставлено <xliff:g id="applied">%1$d</xliff:g> канал.</item>
+        <item quantity="few">Автоматично зіставлено <xliff:g id="applied">%1$d</xliff:g> канали.</item>
+        <item quantity="many">Автоматично зіставлено <xliff:g id="applied">%1$d</xliff:g> каналів.</item>
+        <item quantity="other">Автоматично зіставлено <xliff:g id="applied">%1$d</xliff:g> каналів.</item>
+    </plurals>
+    <plurals name="content_epg_auto_matched_review">
+        <item quantity="one"><xliff:g id="review">%1$d</xliff:g> канал потребує перевірки.</item>
+        <item quantity="few"><xliff:g id="review">%1$d</xliff:g> канали потребують перевірки.</item>
+        <item quantity="many"><xliff:g id="review">%1$d</xliff:g> каналів потребують перевірки.</item>
+        <item quantity="other"><xliff:g id="review">%1$d</xliff:g> каналів потребують перевірки.</item>
+    </plurals>
+    <string name="content_epg_auto_matched"><xliff:g id="applied">%1$s</xliff:g> <xliff:g id="review">%2$s</xliff:g></string>
+    <plurals name="content_epg_auto_matched_no_review">
+        <item quantity="one">Автоматично зіставлено <xliff:g id="applied">%1$d</xliff:g> канал.</item>
+        <item quantity="few">Автоматично зіставлено <xliff:g id="applied">%1$d</xliff:g> канали.</item>
+        <item quantity="many">Автоматично зіставлено <xliff:g id="applied">%1$d</xliff:g> каналів.</item>
+        <item quantity="other">Автоматично зіставлено <xliff:g id="applied">%1$d</xliff:g> каналів.</item>
+    </plurals>
+    <string name="content_epg_title">Програма передач</string>
+    <string name="content_epg_matching">Зіставлення…</string>
+    <string name="content_epg_empty">EPG не додано.</string>
+    <string name="content_epg_no_guide">Немає програми передач.</string>
+    <string name="content_epg_no_programme">На цей час телепередач немає.</string>
+    <string name="content_epg_add_description">Додайте джерело EPG (XMLTV), щоб заповнити програму передач.</string>
+    <string name="content_epg_guide_category">Категорія програми передач</string>
+    <string name="content_epg_search_hint">Пошук каналів програми передач…</string>
+    <string name="content_epg_add">Додати EPG</string>
+    <string name="content_epg_add_favourite">Додати до обраного</string>
+    <string name="content_epg_remove_favourite">Видалити з обраного</string>
+    <string name="content_epg_jump_now">До поточного часу</string>
+    <string name="content_epg_include_logos">Використовувати логотипи з гіда</string>
+    <string name="content_epg_review_description">Ці канали було зіставлено за назвою, але відповідність виявилася недостатньо точною. Прийміть правильні варіанти, а решту пропустіть.</string>
+    <string name="content_epg_accept">Прийняти</string>
+    <string name="content_epg_accept_all">Прийняти всі</string>
+    <string name="content_epg_skip">Пропустити</string>
+    <string name="content_epg_skip_all">Пропустити всі</string>
+    <string name="content_epg_pick_manually">Вибрати канал EPG вручну</string>
+    <string name="content_epg_time_range"><xliff:g id="start">%1$s</xliff:g> – <xliff:g id="end">%2$s</xliff:g></string>
+    <string name="content_epg_all">Усі</string>
+    <string name="content_epg_sort_alpha">А–Я</string>
+    <string name="content_epg_sort_provider">Постачальник</string>
+    <string name="content_epg_sort_catchup">Архів</string>
+    <string name="content_epg_sort_favorites">Обране</string>
+    <string name="content_epg_sort_button">Сортування: <xliff:g id="label">%1$s</xliff:g></string>
+    <string name="content_epg_match_button">Автозіставлення EPG</string>
+    <string name="content_epg_channel_score">→ <xliff:g id="name">%1$s</xliff:g> · <xliff:g id="percent">%2$d</xliff:g>%%</string>
+    <string name="content_epg_bits_separator">" · "</string>
+    <string name="content_epg_watch_start">Дивитися з початку</string>
+    <string name="content_epg_watch_channel">Дивитися канал</string>
+    <string name="content_epg_favourite">В обране</string>
+    <string name="content_epg_unfavourite">Видалити з обраного</string>
+    <string name="content_epg_player_choice_description">Виберіть постійний варіант у розділі «Налаштування › Архів».</string>
+    <string name="content_epg_own_player">Плеєр SkMate IPTV</string>
+    <string name="content_epg_external_player">Зовнішній плеєр</string>
+    <string name="content_epg_time_offset">Зсув часу EPG</string>
+    <string name="content_epg_shift_minutes"><xliff:g id="sign">%1$s</xliff:g><xliff:g id="minutes">%2$s</xliff:g>хв</string>
+    <string name="content_epg_shift_hours"><xliff:g id="sign">%1$s</xliff:g><xliff:g id="hours">%2$s</xliff:g>год</string>
+    <string name="content_epg_shift_hours_minutes"><xliff:g id="sign">%1$s</xliff:g><xliff:g id="hours">%2$s</xliff:g>год <xliff:g id="minutes">%3$s</xliff:g>хв</string>
+    <string name="content_epg_offset_channel_description">Зсуньте програму передач для «<xliff:g id="channel">%1$s</xliff:g>». Використовуйте це, коли східна та західна версії каналу мають спільну програму передач — від\'ємний зсув переносить програму на раніший час.</string>
+    <string name="content_epg_offset_following_global">Дотримується глобального зсуву (<xliff:g id="offset">%1$s</xliff:g>)</string>
+    <string name="content_epg_offset_channel_only">Лише цей канал · глобальний: <xliff:g id="offset">%1$s</xliff:g></string>
+    <string name="content_epg_offset_use_global">Використовувати глобальний зсув</string>
+    <string name="content_preview_single_stream">Попередній перегляд вимкнено — ваш провайдер дозволяє одночасно лише один потік.</string>
+    <string name="content_playlist_picker_subtitle">Діє всюди й запам\'ятовується</string>
+    <string name="content_playlist_marks_note">У режимі «Усі плейлисти» кожен рядок має позначку плейлиста, з якого його взято.</string>
+    <string name="content_action_next_episode">Наступна серія</string>
+    <string name="content_search_in">Пошук: <xliff:g id="name">%1$s</xliff:g></string>
+    <string name="content_live_guide_view">Вигляд телегіда</string>
+    <string name="content_key_watch">Дивитися</string>
+    <string name="content_key_schedule">Розклад</string>
+    <string name="content_key_options">Параметри</string>
+    <string name="content_live_groups">Групи</string>
+    <string name="content_menu_group_watch">Дивитися</string>
+    <string name="content_menu_group_channel">Канал</string>
+    <string name="content_menu_group_guide_data">Дані телегіда</string>
+    <string name="content_menu_group_organise">Упорядкувати</string>
+    <string name="content_epg_offset_global_short">Глобальний</string>
+    <string name="content_live_groups_country">Групи · <xliff:g id="country">%1$s</xliff:g></string>
+    <plurals name="content_live_channel_count">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> канал</item>
+        <item quantity="few"><xliff:g id="count">%1$d</xliff:g> канали</item>
+        <item quantity="many"><xliff:g id="count">%1$d</xliff:g> каналів</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> каналів</item>
+    </plurals>
+    <string name="content_category_recently_watched">Нещодавно переглянуті</string>
+    <string name="content_remind_me">Нагадати</string>
+    <string name="content_remind_before">за <xliff:g id="duration">%1$s</xliff:g></string>
+    <string name="content_key_hold_ok">Утримувати OK</string>
+    <string name="content_epg_starts_in">Почнеться через <xliff:g id="duration">%1$s</xliff:g></string>
+    <string name="content_epg_today">Сьогодні</string>
+    <string name="content_epg_tomorrow">Завтра</string>
+    <string name="content_epg_yesterday">Учора</string>
+    <string name="content_epg_now_short">Зараз</string>
+    <string name="content_epg_sort_catchup_first">Спочатку з архівом</string>
+    <string name="content_epg_sort_favorites_first">Спочатку обране</string>
+    <string name="content_epg_order_title">Порядок каналів</string>
+    <string name="content_epg_order_hint">Наступного разу відкриється так само</string>
+    <string name="content_epg_category_hint">Той самий список, що у Прямому ефірі</string>
+    <string name="content_menu_group_new">Нове</string>
+    <string name="content_menu_group_record">Запис</string>
+    <string name="content_epg_after_time">після <xliff:g id="time">%1$s</xliff:g></string>
+    <string name="content_reminder_set">Нагадування встановлено</string>
+    <string name="content_live_list_view">Вигляд списку</string>
+    <plurals name="content_epg_channels_matched">
+        <item quantity="one">Зіставлено <xliff:g id="count">%1$d</xliff:g> канал</item>
+        <item quantity="few">Зіставлено <xliff:g id="count">%1$d</xliff:g> канали</item>
+        <item quantity="many">Зіставлено <xliff:g id="count">%1$d</xliff:g> каналів</item>
+        <item quantity="other">Зіставлено <xliff:g id="count">%1$d</xliff:g> каналів</item>
+    </plurals>
+    <plurals name="content_epg_review_count">
+        <item quantity="one">Перевірити <xliff:g id="count">%1$d</xliff:g> зіставлення</item>
+        <item quantity="few">Перевірити <xliff:g id="count">%1$d</xliff:g> зіставлення</item>
+        <item quantity="many">Перевірити <xliff:g id="count">%1$d</xliff:g> зіставлень</item>
+        <item quantity="other">Перевірити <xliff:g id="count">%1$d</xliff:g> зіставлень</item>
+    </plurals>
+    <string name="content_key_browse">Огляд</string>
+    <string name="content_key_channels">Канали</string>
+    <string name="content_key_programmes">Передачі</string>
+    <string name="content_key_menu">Меню</string>
+    <string name="content_key_enter">Відкрити</string>
+    <string name="content_key_select">Вибрати</string>
+    <string name="content_key_unselect">Зняти вибір</string>
+    <string name="content_key_page">Сторінка</string>
+    <string name="content_history_overlay_hint">Нещодавно переглянуті канали, спочатку нові</string>
+    <string name="content_watched_duration">переглянуто <xliff:g id="value">%1$s</xliff:g></string>
+    <string name="content_menu_group_show">Показувати</string>
+    <string name="content_epg_show_empty">Канали без телегіда</string>
+    <string name="content_epg_show_preview">Попередній перегляд відео</string>
+    <string name="content_epg_view_timeline">Хронологія</string>
+    <string name="content_menu_group_view">Вигляд</string>
+    <string name="content_vod_providers">Провайдери</string>
+    <string name="content_sort_movies_title">Сортування фільмів</string>
+    <string name="content_sort_series_title">Сортування серіалів</string>
+    <string name="content_sort_applies_hint">Застосовується до всіх категорій розділу</string>
+    <string name="content_sort_provider_order">Порядок провайдера</string>
+    <string name="content_sort_provider_order_hint">Порядок вашого плейлиста</string>
+    <string name="content_sort_rating_hint">Спочатку високий</string>
+    <string name="content_sort_date_added_hint">Спочатку нові</string>
+    <string name="content_menu_group_library">Бібліотека</string>
+    <string name="content_menu_group_details">Подробиці</string>
+    <string name="content_movie_details">Про фільм</string>
+    <string name="content_series_details">Про серіал</string>
+    <plurals name="content_vod_title_count">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> фільм</item>
+        <item quantity="few"><xliff:g id="count">%1$d</xliff:g> фільми</item>
+        <item quantity="many"><xliff:g id="count">%1$d</xliff:g> фільмів</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> фільмів</item>
+    </plurals>
+    <plurals name="content_vod_series_count">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> серіал</item>
+        <item quantity="few"><xliff:g id="count">%1$d</xliff:g> серіали</item>
+        <item quantity="many"><xliff:g id="count">%1$d</xliff:g> серіалів</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> серіалів</item>
+    </plurals>
+    <string name="content_resume_episode">Продовжити <xliff:g id="episode">%1$s</xliff:g></string>
+    <string name="content_play_episode">Дивитися <xliff:g id="episode">%1$s</xliff:g></string>
+    <string name="content_download_season">Завантажити сезон</string>
+    <string name="content_episode_order">Порядок серій</string>
+    <string name="content_episode_order_hint">Запам\'ятовується для цього серіалу</string>
+    <string name="content_hide_watched_episodes">Приховати переглянуті серії</string>
+    <string name="content_episode_watched">Переглянуто</string>
+    <string name="content_play_from_start">Дивитися спочатку</string>
+    <string name="content_episode_details">Відомості про серію</string>
+    <string name="content_season_specials">Спецвипуски</string>
+    <string name="content_poster_size">Розмір постерів</string>
+    <string name="content_vod_more_in">Ще в категорії «<xliff:g id="category">%1$s</xliff:g>»</string>
+    <string name="content_no_guide">Немає телепрограми для цього каналу</string>
+    <string name="content_no_guide_short">Телепрограма відсутня</string>
+    <string name="content_guide_loading">Завантажуємо телепрограму…</string>
+    <string name="content_preview_pick_channel">Виберіть канал, щоб переглянути його тут</string>
+    <string name="content_channel_logo">Власний логотип</string>
+    <string name="content_channel_logo_hint">Вставте посилання на PNG або JPG. Порожньо — повернути початковий</string>
+    <string name="content_channel_logo_link">Посилання на зображення</string>
+    <string name="content_epg_match_linked">Прив\'язано</string>
+    <string name="content_guide_days">Дні</string>
+    <string name="content_hint_archive_days">▶ Програма та архів по днях</string>
+</resources>

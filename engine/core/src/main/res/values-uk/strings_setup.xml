@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="setup_background_image">Фонове зображення</string>
+    <string name="setup_background_image_description">Виберіть фотографію, яка відображатиметься за інтерфейсом, або очистьте її, щоб повернути однотонні панелі.</string>
+    <string name="setup_from_device">На пристрої</string>
+    <string name="setup_from_phone">Віддалено</string>
+    <string name="setup_send_from_phone">Надсилання з іншого пристрою</string>
+    <string name="setup_phone_background_description">На будь-якому пристрої з браузером у тій самій мережі Wi-Fi — телефоні, комп\'ютері чи іншому телевізорі — відскануйте QR-код (або відкрийте URL), введіть цей PIN і надішліть фото. Воно одразу стане фоном.</string>
+    <string name="setup_opening_server">Запуск сервера…</string>
+    <string name="setup_enter_pin_browser">Введіть цей PIN у браузері</string>
+    <string name="setup_open_url">Або відкрийте цей URL</string>
+    <string name="setup_try_again">Повторити</string>
+    <string name="setup_start_again_new_pin">Почати заново з новим PIN</string>
+    <string name="setup_companion_invalid_port">Введіть коректний номер порту від 1 до 65535.</string>
+    <string name="setup_companion_port_in_use">Порт <xliff:g id="port">%1$d</xliff:g> уже використовується. Спробуйте інший порт.</string>
+    <string name="setup_companion_unavailable">Не вдалося запустити локальний сервер. Повторіть спробу.</string>
+    <string name="setup_companion_locked">Забагато невірних спроб введення PIN — з міркувань безпеки з\'єднання закрито.</string>
+    <string name="setup_tmdb_name">Указати назву в TMDB</string>
+    <string name="setup_tmdb_description">Введіть точну назву з TMDB для зіставлення. Рік указувати необов\'язково, але він допоможе, якщо кілька творів мають однакову назву.</string>
+    <string name="setup_year_optional">Рік (необов\'язково)</string>
+    <string name="setup_pick_location">Виберіть розташування</string>
+    <string name="setup_grant_storage_access">Надати повний доступ до сховища</string>
+    <string name="setup_use_folder">Використовувати цю папку</string>
+    <string name="setup_new_folder">Нова папка</string>
+    <string name="setup_folder_name">Назва папки</string>
+    <string name="setup_folder_example">Наприклад, Моє ТБ</string>
+    <string name="setup_from_current_folder">..</string>
+    <string name="setup_move_indicator">↕</string>
+    <string name="setup_get_started">Почати</string>
+    <string name="setup_display_size_title">Налаштуйте зручний розмір</string>
+    <string name="setup_before_you_start">Перед початком</string>
+    <string name="setup_disclaimer">SkMate IPTV — це лише медіаплеєр. Він не містить каналів, плейлистів чи контенту. Ви самостійно додаєте власні легально доступні джерела Xtream, M3U або Stalker і несете за них відповідальність.</string>
+    <string name="setup_i_understand">Зрозуміло</string>
+    <string name="setup_set_up_owntv">Налаштування SkMate IPTV</string>
+    <string name="setup_setup_choice_description">Почніть із нуля або відновіть профілі, плейлисти й обране з файлу резервної копії чи з іншого пристрою.</string>
+    <string name="setup_new_profile">Новий профіль</string>
+    <string name="setup_create_profile_add_sources">Створити профіль і додати джерела</string>
+    <string name="setup_import_profiles_playlists">Імпортувати профілі та плейлисти з файлу</string>
+    <string name="setup_sync_device">З іншого пристрою</string>
+    <string name="setup_sync_device_description">Скопіюйте все з іншого пристрою SkMate IPTV через Wi-Fi</string>
+    <string name="setup_add_playlist">Додати плейлист</string>
+    <string name="setup_add_playlist_description">Додайте джерело для цього профілю або налаштуйте його пізніше.</string>
+    <string name="setup_existing">Наявні</string>
+    <string name="setup_use_other_profile_playlists">Використати плейлисти іншого профілю</string>
+    <string name="setup_import">Імпорт</string>
+    <string name="setup_restore_backup_file">Відновити з файлу резервної копії</string>
+    <string name="setup_skip_for_now">Поки пропустити</string>
+    <string name="setup_use_existing_playlists">Використати наявні плейлисти</string>
+    <string name="setup_pick_playlists">Виберіть плейлисти, які потрібно додати до цього профілю.</string>
+    <plurals name="setup_add_selected_playlists">
+        <item quantity="one">Додати <xliff:g id="count">%1$d</xliff:g> плейлист</item>
+        <item quantity="few">Додати <xliff:g id="count">%1$d</xliff:g> плейлисти</item>
+        <item quantity="many">Додати <xliff:g id="count">%1$d</xliff:g> плейлистів</item>
+        <item quantity="other">Додати <xliff:g id="count">%1$d</xliff:g> плейлистів</item>
+    </plurals>
+    <string name="setup_restoring">Відновлення…</string>
+    <string name="setup_wrong_backup_password">Невірний пароль резервної копії</string>
+    <string name="setup_enter_backup_password">Введіть пароль резервної копії</string>
+    <string name="setup_password_mismatch_sealed">Пароль не підійшов. Ця резервна копія зашифрована — її неможливо відкрити без пароля, з яким її було створено.</string>
+    <string name="setup_password_mismatch">Пароль не підійшов. Повторіть спробу або пропустіть цей крок, щоб відновити все, крім збережених паролів.</string>
+    <string name="setup_backup_encrypted_prompt">Ця резервна копія зашифрована. Щоб відкрити та відновити її, введіть пароль резервної копії.</string>
+    <string name="setup_backup_passwords_encrypted_prompt">Паролі в цій резервній копії зашифровані. Щоб відновити їх, введіть пароль резервної копії. Або пропустіть цей крок, щоб відновити все інше, а паролі ввести пізніше.</string>
+    <string name="setup_backup_password">Пароль резервної копії</string>
+    <string name="setup_skip_no_passwords">Пропустити (без паролів)</string>
+    <string name="setup_restore">Відновити</string>
+    <string name="setup_restore_failed">Не вдалося виконати відновлення</string>
+    <string name="setup_backup_read_failed">Не вдалося прочитати файл резервної копії</string>
+    <string name="setup_invalid_mac">Некоректна MAC-адреса — використовуйте формат AA:BB:CC:DD:EE:FF</string>
+    <string name="setup_pick_backup_file">Виберіть файл резервної копії для відновлення</string>
+    <string name="setup_restore_a_backup">Відновлення резервної копії</string>
+    <string name="setup_restore_choice_description">Надішліть резервну копію віддалено з будь-якого пристрою з браузером у тій самій мережі Wi-Fi або виберіть файл копії, який уже є на цьому пристрої.</string>
+    <string name="setup_upload_from_wifi_device">Завантажити з пристрою у вашій мережі Wi-Fi</string>
+    <string name="setup_local_file">Локальний файл</string>
+    <string name="setup_pick_backup_local">Вибрати файл резервної копії на цьому пристрої</string>
+    <string name="setup_run_in_background">Продовжити у фоновому режимі</string>
+    <string name="setup_importing_catalog">Імпорт каталогу…</string>
+    <string name="setup_preparing_catalog">Підготовка каталогу</string>
+    <string name="setup_watching_during_import">Можна почати перегляд, доки завантажується решта каталогу.</string>
+    <string name="setup_all_set">Усе готово!</string>
+    <plurals name="setup_restored_items">
+        <item quantity="one">Відновлено <xliff:g id="items">%1$d</xliff:g> елемент. Повторно синхронізуйте джерела, щоб завантажити контент.</item>
+        <item quantity="few">Відновлено <xliff:g id="items">%1$d</xliff:g> елементи. Повторно синхронізуйте джерела, щоб завантажити контент.</item>
+        <item quantity="many">Відновлено <xliff:g id="items">%1$d</xliff:g> елементів. Повторно синхронізуйте джерела, щоб завантажити контент.</item>
+        <item quantity="other">Відновлено <xliff:g id="items">%1$d</xliff:g> елементів. Повторно синхронізуйте джерела, щоб завантажити контент.</item>
+    </plurals>
+    <string name="setup_passwords_omitted">Після цього повторно введіть усі збережені паролі.</string>
+    <plurals name="setup_skipped_sources">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> джерело пропущено, оскільки ця версія не підтримує тип його плейлиста.</item>
+        <item quantity="few"><xliff:g id="count">%1$d</xliff:g> джерела пропущено, оскільки ця версія не підтримує типи їхніх плейлистів.</item>
+        <item quantity="many"><xliff:g id="count">%1$d</xliff:g> джерел пропущено, оскільки ця версія не підтримує типи їхніх плейлистів.</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> джерел пропущено, оскільки ця версія не підтримує типи їхніх плейлистів.</item>
+    </plurals>
+    <string name="setup_continue">Продовжити</string>
+    <string name="setup_import_failed">Не вдалося виконати імпорт</string>
+    <string name="setup_try_again_caps">Повторити</string>
+    <string name="setup_opening">Запуск…</string>
+    <string name="setup_add_source">Додати джерело</string>
+    <string name="setup_edit_source">Редагувати джерело</string>
+    <string name="setup_edit_source_description">Оновіть дані цього джерела або змініть налаштування його автооновлення.</string>
+    <string name="setup_byo_source_description">SkMate IPTV — це плеєр: додайте власне джерело Xtream, M3U або Stalker.</string>
+    <string name="setup_xtream">Xtream</string>
+    <string name="setup_m3u">M3U / M3U8</string>
+    <string name="setup_stalker_mac">Stalker (MAC)</string>
+    <string name="setup_source_name_optional">Назва (необов\'язково)</string>
+    <string name="setup_default_iptv">Моє IPTV</string>
+    <string name="setup_name_default_playlist">Мій плейлист</string>
+    <string name="setup_default_portal">Мій портал</string>
+    <string name="setup_default_profile">Профіль</string>
+    <string name="setup_guest_profile">Гість</string>
+    <string name="setup_guest_profile_n">Гість <xliff:g id="number">%1$d</xliff:g></string>
+    <string name="setup_from_device_line">Вибрати фото, збережене на цьому телевізорі</string>
+    <string name="setup_from_phone_line">Надіслати фото з телефона через Wi-Fi</string>
+    <string name="setup_server_url">URL сервера</string>
+    <string name="setup_server_example">http://host:port</string>
+    <string name="setup_username">Ім\'я користувача</string>
+    <string name="setup_password">Пароль</string>
+    <string name="setup_password_keep">Пароль (залиште порожнім, щоб зберегти поточний)</string>
+    <string name="setup_playlist_url_local_file">URL плейлиста або локальний файл</string>
+    <string name="setup_playlist_example">http://…/плейлист.m3u</string>
+    <string name="setup_playlist_file_unavailable">Файл не знайдено, виберіть його ще раз</string>
+    <string name="setup_playlist_path_unsupported">Цей шлях до локального плейлиста не підтримується.</string>
+    <string name="setup_local_file_choose">Вибрати локальний файл .m3u / .m3u8…</string>
+    <string name="setup_local_file_prefix">Локальний файл: <xliff:g id="name">%1$s</xliff:g></string>
+    <string name="setup_portal_url">URL порталу</string>
+    <string name="setup_portal_example">http://host:port/c/</string>
+    <string name="setup_mac_address">MAC-адреса</string>
+    <string name="setup_mac_example">00:1A:79:AA:BB:CC</string>
+    <string name="setup_mac_invalid">Введіть 12 символів, наприклад 00:1A:79:AA:BB:CC</string>
+    <string name="setup_error_address_scheme">Адреса має починатися з http:// або https://</string>
+    <string name="setup_error_portal_address">Перевірте адресу порталу, наприклад http://сервер:порт/c/</string>
+    <string name="setup_error_mac">MAC-адреса: <xliff:g id="hint">%1$s</xliff:g></string>
+    <string name="setup_error_unreachable">Сервер не відповідає</string>
+    <string name="setup_error_not_playlist">За посиланням не плейлист</string>
+    <string name="setup_error_denied">Сервер відхиляє доступ — перевірте User-Agent або VPN</string>
+    <string name="setup_error_login">Невірне ім\'я користувача або пароль</string>
+    <string name="setup_error_expired">Термін дії підписки закінчився</string>
+    <string name="setup_device_model_preset">Профіль моделі пристрою (User-Agent)…</string>
+    <string name="setup_testing">Перевірка…</string>
+    <string name="setup_test_connection">Перевірити з\'єднання</string>
+    <string name="setup_user_agent_optional">User-Agent (необов\'язково)</string>
+    <string name="setup_user_agent_example">Наприклад, VLC/3.0.20 LibVLC/3.0.20</string>
+    <string name="setup_referer_optional">Referer (необов\'язково)</string>
+    <string name="setup_referer_example">Наприклад, https://example.com/</string>
+    <string name="setup_auto_refresh">Автооновлення</string>
+    <string name="setup_auto_refresh_description">Вимк., під час запуску або коли дані застаріли</string>
+    <string name="setup_default_playlist">Плейлист за замовчуванням</string>
+    <string name="setup_default_playlist_description">Показувати в усьому додатку лише цей плейлист. Вимкніть, щоб показувати всі плейлисти. Змінити налаштування можна будь-коли на верхній панелі.</string>
+    <string name="setup_what_to_sync">Що синхронізувати</string>
+    <string name="setup_sync_off_editing">Вимкнені розділи залишаються прихованими, і дані для них ніколи не завантажуються. Після повторного ввімкнення розділу збережені в кеші рядки з\'являються одразу.</string>
+    <string name="setup_sync_choices">«Зараз» — імпорт насамперед · «Пізніше» — синхронізація у фоновому режимі · «Вимк.» — дані не завантажуються і не відображаються.</string>
+    <string name="setup_live_tv">Прямий ефір</string>
+    <string name="setup_channels_categories">Канали та категорії</string>
+    <string name="setup_movies">Фільми</string>
+    <string name="setup_vod_movie_catalog">Каталог фільмів VOD</string>
+    <string name="setup_series">Серіали</string>
+    <string name="setup_tv_series_catalog">Каталог серіалів</string>
+    <string name="setup_start_import">Почати імпорт</string>
+    <string name="setup_update_source_save">Зберегти</string>
+    <string name="setup_pick_playlist_file">Виберіть файл плейлиста (.m3u / .m3u8)</string>
+    <string name="setup_device_model_preset_title">Профіль моделі пристрою</string>
+    <string name="setup_auto_refresh_title">Автооновлення</string>
+    <string name="setup_on">Увімк.</string>
+    <string name="setup_now">Зараз</string>
+    <string name="setup_later">Пізніше</string>
+    <string name="setup_off">Вимк.</string>
+    <string name="setup_default_mag">За замовчуванням (MAG200)</string>
+    <string name="setup_mag250">MAG250</string>
+    <string name="setup_mag254">MAG254</string>
+    <string name="setup_mag270">MAG270</string>
+    <string name="setup_mag420">MAG420</string>
+    <string name="companion_pin_page_title">SkMate IPTV — введення PIN</string>
+    <string name="companion_pin_heading">Введіть PIN</string>
+    <string name="companion_pin_description">Щоб продовжити, введіть 6-значний PIN, показаний на телевізорі.</string>
+    <string name="companion_pin_placeholder">••••••</string>
+    <string name="companion_pin_aria">PIN</string>
+    <string name="companion_continue">Продовжити</string>
+    <string name="companion_pin_mismatch">PIN не збігається — повторіть спробу.</string>
+    <string name="companion_service_config_empty">Введіть ключ API, URL Worker або обидва значення.</string>
+    <string name="companion_service_config_invalid_key">Цей ключ API виглядає недійсним.</string>
+    <string name="companion_service_config_invalid_url">Введіть коректний URL Worker із HTTPS.</string>
+    <string name="companion_service_config_empty_account">Введіть ім\'я користувача та пароль OpenSubtitles або власні дані API.</string>
+    <string name="companion_service_config_invalid_credentials">Ці дані облікового запису занадто довгі. Перевірте їх і повторіть спробу.</string>
+    <string name="companion_open_subtitles_description">Увійдіть в OpenSubtitles для свого телевізора. Власні дані API нижче вказуйте лише за їх наявності.</string>
+    <string name="companion_service_config_sent">Дані підключення очікують на телевізорі. Перевірте та збережіть їх там.</string>
+    <string name="companion_service_config_again">Надіслати інші дані підключення</string>
+    <string name="companion_add_page_title">SkMate IPTV — додати джерело</string>
+    <string name="companion_add_heading">Додати джерело</string>
+    <string name="companion_add_description">Заповніть дані одного джерела й натисніть «Надіслати». Воно з\'явиться на телевізорі — коли будете готові, візьміть пульт і натисніть там «Почати імпорт».</string>
+    <string name="companion_default_playlist">Плейлист за замовчуванням</string>
+    <string name="companion_send_to_tv">Надіслати на телевізор</string>
+    <string name="companion_sync_xtream_hint">Що синхронізувати: «Зараз» — імпорт насамперед, «Пізніше» — синхронізація у фоновому режимі, «Вимк.» — дані не завантажуються.</string>
+    <string name="companion_sync_stalker_hint">Що синхронізувати: за замовчуванням для прямого ефіру вибрано «Зараз», а для фільмів і серіалів — «Пізніше» (VOD у Stalker працює повільно).</string>
+    <string name="companion_saved_page_title">SkMate IPTV — надіслано</string>
+    <string name="companion_saved_heading">Надіслано на телевізор ✓</string>
+    <string name="companion_saved_source_body">Джерело <xliff:g id="name">%1$s</xliff:g> тепер відображається на екрані додавання джерела на телевізорі. Перевірте там дані й натисніть «Почати імпорт» на пульті.</string>
+    <string name="companion_saved_send_another">Надіслати інше джерело</string>
+    <string name="companion_saved_backup_body">Резервна копія тепер на телевізорі. Візьміть пульт і виберіть, які дані відновити.</string>
+    <string name="companion_saved_backup_link">Надіслати інший файл</string>
+    <string name="companion_saved_image_body">Зображення тепер використовується як фон на телевізорі.</string>
+    <string name="companion_saved_image_link">Надіслати інше зображення</string>
+    <string name="companion_backup_page_title">SkMate IPTV — відновлення резервної копії</string>
+    <string name="companion_backup_heading">Відновлення резервної копії</string>
+    <string name="companion_backup_description">Виберіть файл резервної копії SkMate IPTV (.own або старіший .json) і натисніть «Надіслати». Його буде передано на телевізор — візьміть пульт і виберіть там, які дані відновити.</string>
+    <string name="companion_backup_file">Файл резервної копії</string>
+    <string name="companion_choose_backup">Спочатку виберіть файл резервної копії.</string>
+    <string name="companion_playlist_file">Або завантажте файл плейлиста</string>
+    <string name="companion_playlist_url_or_file">Введіть URL плейлиста або виберіть файл.</string>
+    <string name="companion_sending">Надсилання…</string>
+    <string name="companion_upload_failed">Не завантажилося (<xliff:g id="status">%1$d</xliff:g>), перевірте PIN</string>
+    <string name="companion_could_not_reach">Телевізор не знайдено в мережі</string>
+    <string name="companion_could_not_read">Не вдалося прочитати цей файл.</string>
+    <string name="companion_image_page_title">SkMate IPTV — фонове зображення</string>
+    <string name="companion_image_heading">Надсилання фонового зображення</string>
+    <string name="companion_image_description">Виберіть фотографію (JPG, PNG або WebP) і натисніть «Надіслати». Вона стане фоновим зображенням за інтерфейсом телевізора.</string>
+    <string name="companion_image_file">Файл зображення</string>
+    <string name="companion_choose_image">Спочатку виберіть зображення.</string>
+    <string name="companion_image_too_large">Це зображення занадто велике (не більше 25 МБ).</string>
+    <string name="companion_download_page_title">SkMate IPTV — завантажити резервну копію</string>
+    <string name="companion_download_heading">Завантаження резервної копії</string>
+    <string name="companion_download_description">На вашому телевізорі підготовлено файл резервної копії SkMate IPTV. Натисніть кнопку, щоб зберегти його на цьому пристрої (owntv-backup.own). Зберігайте його в надійному місці — пізніше з нього можна буде відновити дані.</string>
+    <string name="companion_download_backup">Завантажити резервну копію</string>
+    <string name="companion_error_bad_request">Некоректний запит</string>
+    <string name="companion_error_body_too_large">Тіло запиту занадто велике.</string>
+    <string name="companion_error_unauthorized">Помилка авторизації. Перевірте PIN і повторіть спробу.</string>
+    <string name="companion_error_not_found">Не знайдено.</string>
+    <string name="companion_error_no_backup">Немає доступної резервної копії.</string>
+    <string name="companion_error_backup_too_large">Резервна копія занадто велика.</string>
+    <string name="companion_error_empty_backup">Резервна копія порожня.</string>
+    <string name="companion_error_image_too_large">Зображення занадто велике.</string>
+    <string name="companion_error_invalid_image">Завантажений файл не є допустимим зображенням.</string>
+    <string name="companion_error_missing_fields">Не заповнено обов\'язкові поля.</string>
+    <string name="setup_invalid_locale">У цій резервній копії було вказано непідтримувану мову додатка. Відновлення виконано, але поточну мову не змінено.</string>
+    <string name="setup_prefer_hls_live_tv">Надавати перевагу HLS для прямого ефіру</string>
+    <string name="setup_hide_new_categories">Приховувати нові категорії за замовчуванням</string>
+    <string name="setup_hide_new_categories_description">Для всього профілю: категорії, що з\'являться під час наступних синхронізацій, спершу будуть приховані. Їх завжди можна знайти на екрані «Персоналізація».</string>
+    <string name="setup_prefer_hls_description">Пріоритет HLS (.m3u8) над MPEG-TS для прямого ефіру. Якщо HLS не працює, використовується MPEG-TS. Перегляд архіву завжди використовує MPEG-TS.</string>
+    <string name="setup_prefer_hls_description_supported">Пріоритет HLS (.m3u8) над MPEG-TS для прямого ефіру. Якщо HLS не працює, використовується MPEG-TS. Перегляд архіву завжди використовує MPEG-TS. Ваш провайдер повідомляє про підтримку HLS.</string>
+    <string name="setup_prefer_hls_description_unsupported">Пріоритет HLS (.m3u8) над MPEG-TS для прямого ефіру. Якщо HLS не працює, використовується MPEG-TS. Перегляд архіву завжди використовує MPEG-TS. Ваш провайдер не повідомляє про підтримку HLS — ви все одно можете спробувати.</string>
+    <string name="setup_hls_test_support">Перевірити підтримку HLS</string>
+    <string name="setup_hls_testing">Перевірка HLS…</string>
+    <string name="setup_hls_test_failed">Перевірка не вдалася: <xliff:g id="reason">%1$s</xliff:g></string>
+    <string name="setup_hls_test_provider_unreachable">Провайдер не відповідає</string>
+    <string name="setup_hls_test_works">✓ HLS працює — ваш провайдер повернув плейлист.</string>
+    <string name="setup_hls_test_works_unadvertised">✓ HLS працює — ваш провайдер повернув плейлист, хоча й не повідомляє про підтримку HLS.</string>
+    <string name="setup_hls_test_busy">Не вдалося завершити — наразі в обліковому записі вичерпано ліміт підключень (HTTP <xliff:g id="status">%1$d</xliff:g>). Зупиніть усе інше відтворення та повторіть перевірку.</string>
+    <string name="setup_hls_test_not_served">HLS не запрацював — <xliff:g id="reason">%1$s</xliff:g>. Залиште цей параметр вимкненим, і прямий ефір використовуватиме MPEG-TS.</string>
+    <string name="setup_hls_test_reason_not_playlist">сервер відповів, але не плейлистом</string>
+    <string name="setup_hls_test_reason_no_endpoint">немає HLS-адреси для цього каналу (HTTP <xliff:g id="status">%1$d</xliff:g>)</string>
+    <string name="setup_hls_test_inconclusive">Не вдалося перевірити (<xliff:g id="reason">%1$s</xliff:g>). <xliff:g id="provider_claim">%2$s</xliff:g></string>
+    <string name="setup_hls_test_reason_http">HTTP <xliff:g id="status">%1$d</xliff:g></string>
+    <string name="setup_hls_test_reason_no_answer">немає відповіді</string>
+    <string name="setup_hls_test_reason_no_live_channels">у цьому плейлисті немає каналів прямого ефіру для перевірки</string>
+    <string name="setup_hls_test_reason_dead_channel">тестовий канал не відтворювався і через MPEG-TS, тож він, можливо, просто непрацюючий</string>
+    <string name="setup_hls_provider_advertises">Ваш провайдер справді повідомляє про підтримку HLS.</string>
+    <string name="setup_hls_provider_does_not_advertise">Ваш провайдер не повідомляє про підтримку HLS.</string>
+    <string name="setup_stalker_advanced_identity">Розширена ідентифікація пристрою</string>
+    <string name="setup_stalker_serial_number_optional">Серійний номер (необов\'язково)</string>
+    <string name="setup_stalker_device_id_optional">Ідентифікатор пристрою (необов\'язково)</string>
+    <string name="setup_stalker_device_id2_optional">Ідентифікатор пристрою 2 (необов\'язково)</string>
+    <string name="setup_stalker_signature_optional">Підпис (необов\'язково)</string>
+    <string name="setup_stalker_login_optional">Логін порталу (необов\'язково)</string>
+    <string name="setup_stalker_password_optional">Пароль порталу (необов\'язково)</string>
+    <string name="companion_error_pair_failed">Не вдалося створити пару з цим пристроєм.</string>
+    <string name="local_sync_browser_title">Локальна синхронізація SkMate IPTV</string>
+    <string name="local_sync_browser_body">Ця адреса призначена для додатка SkMate IPTV на іншому пристрої. Відкрийте там локальну синхронізацію та виберіть цей пристрій зі списку.</string>
+    <string name="setup_step_display">Екран</string>
+    <string name="setup_step_playlist">Плейлист</string>
+    <string name="setup_step_ready">Готово</string>
+    <string name="setup_key_previous_step">Попередній крок</string>
+    <string name="setup_welcome_short">Вітаємо!</string>
+    <string name="setup_welcome_title">Вітаємо в SkMate IPTV</string>
+    <string name="setup_welcome_sub">Ваш власний IPTV-плеєр. Виберіть мову, щоб почати — її можна змінити пізніше в налаштуваннях.</string>
+    <plurals name="setup_languages_all">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> мова</item>
+        <item quantity="few">Усі <xliff:g id="count">%1$d</xliff:g> мови</item>
+        <item quantity="many">Усі <xliff:g id="count">%1$d</xliff:g> мов</item>
+        <item quantity="other">Усі <xliff:g id="count">%1$d</xliff:g> мов</item>
+    </plurals>
+    <string name="setup_display_sub">Виберіть зручний розмір: екран змінюється одразу.</string>
+    <string name="setup_display_sub_mobile">Наскільки великими інтерфейс і текст відображаються на цьому телефоні. Рядок нижче змінюється одразу.</string>
+    <string name="setup_line_zoom">Усе на екрані</string>
+    <string name="setup_line_font">Лише текст</string>
+    <string name="setup_line_theme">Колір інтерфейсу</string>
+    <string name="setup_line_app_icon">Як SkMate IPTV виглядає на головному екрані телевізора</string>
+    <string name="setup_line_app_icon_mobile">Як SkMate IPTV виглядає на головному екрані</string>
+    <string name="setup_restore_card_line">Із файлу або віддалено з іншого пристрою</string>
+    <string name="setup_device_appear">Тут з\'являться пристрої з увімкненим режимом синхронізації</string>
+    <string name="setup_device_address_hint">або введіть адресу іншого пристрою</string>
+    <string name="setup_profile_sub">У кожного профілю свої обране, історія та головна. Додати ще можна пізніше в Налаштування › Профіль.</string>
+    <string name="setup_avatar">Аватар</string>
+    <string name="setup_avatar_line">Виберіть, хто вам ближче</string>
+    <string name="setup_create_profile">Створити профіль</string>
+    <string name="setup_phone_card_line">Заповніть форму в браузері на іншому пристрої — так найшвидше</string>
+    <string name="setup_importing_title">Імпорт: <xliff:g id="name">%1$s</xliff:g></string>
+    <string name="setup_add_guide">Додати телегід</string>
+    <string name="setup_add_guide_line">У нового встановлення ще немає телегіда</string>
+    <string name="setup_remote_wifi">Підключайтеся до свого Wi-Fi: телефон має бути в тій самій мережі, що й телевізор</string>
+    <string name="setup_remote_wifi_named">Підключайтеся до свого Wi-Fi: <xliff:g id="ssid">%1$s</xliff:g>. Телефон має бути в тій самій мережі, що й телевізор</string>
+    <string name="setup_remote_wifi_range">Підключайтеся до свого Wi-Fi: телефон має бути в мережі <xliff:g id="range">%1$s</xliff:g>, як і телевізор</string>
+    <string name="setup_files_hidden_grant_access">Відкрити файл на телевізорі</string>
+    <string name="setup_local_files_none">На телевізорі немає файлів плейлистів</string>
+    <string name="setup_local_files_none_hint">Покладіть файл .m3u в Завантаження або на флешку</string>
+    <string name="setup_author_playlist_line">Канали від автора, оновлюються автоматично</string>
+    <string name="setup_guide_attached">Телегід підключено. Можна додати ще один</string>
+    <string name="terms_title">Умови використання</string>
+    <string name="terms_intro">Ці умови — угода між вами та розробником SkMate IPTV. Користуючись додатком, ви приймаєте їх. Якщо ви не згодні, не користуйтеся додатком.</string>
+    <string name="terms_h_player">Лише плеєр</string>
+    <string name="terms_player">SkMate IPTV — медіаплеєр. Додаток не надає, не зберігає й не поширює канали, плейлисти, фільми чи будь-який інший контент і не дає до нього доступ. Щоб щось дивитися, ви додаєте власні джерела. Додаток безкоштовний і не продає підписок на контент.</string>
+    <string name="terms_h_content">Ваша відповідальність за контент</string>
+    <string name="terms_content">Ви самі відповідаєте за все, що додаєте в додаток. Додавайте лише джерела, які маєте право використовувати, і дотримуйтеся законів своєї країни, зокрема щодо авторського права. Не використовуйте додаток для незаконного перегляду, запису чи поширення контенту. Розробник не перевіряє й не контролює додані вами джерела.</string>
+    <string name="terms_h_data">Ваші дані</string>
+    <string name="terms_data">Плейлисти, обране, історія та налаштування зберігаються на цьому пристрої. Додаток не збирає персональні дані й не показує рекламу. Він звертається до мережі лише для роботи: до ваших джерел і телегідів, до GitHub по оновлення, до сервісів погоди й описів фільмів, якщо вони ввімкнені.</string>
+    <string name="terms_h_warranty">Без гарантій</string>
+    <string name="terms_warranty">Додаток надається «як є». Розробник не гарантує, що він працюватиме без помилок і перебоїв, із будь-яким пристроєм або з будь-яким джерелом.</string>
+    <string name="terms_h_liability">Обмеження відповідальності</string>
+    <string name="terms_liability">Тією мірою, якою це допускає закон, розробник не відповідає за прямі чи непрямі збитки від використання додатка або неможливості ним користуватися, зокрема за зміст і доступність доданих вами джерел.</string>
+    <string name="terms_h_license">Відкритий код</string>
+    <string name="terms_license">Вихідний код SkMate IPTV відкритий і поширюється за ліцензією GNU GPL версії 3. Ліцензія описує ваші права на код; ці умови описують користування додатком.</string>
+    <string name="terms_h_changes">Зміни</string>
+    <string name="terms_changes">Умови можуть змінюватися. Якщо зміни суттєві, додаток покаже нову редакцію та попросить прийняти її знову.</string>
+    <string name="terms_h_contact">Зв\'язок</string>
+    <string name="terms_contact">Запитання та повідомлення про помилки: чат t.me/skmatetv і github.com/swensi17/skmate-iptv.</string>
+    <string name="terms_confirm">Натискаючи «Прийняти», ви підтверджуєте, що прочитали ці умови та погоджуєтеся з ними.</string>
+    <string name="terms_accept">Прийняти</string>
+    <string name="terms_decline">Відмовитися та вийти</string>
+    <string name="storage_allow_files">Дозволити доступ до файлів</string>
+    <string name="storage_allow_files_line">Без нього Android приховує файли, збережені до очищення даних або перевстановлення, зокрема й резервну копію</string>
+</resources>

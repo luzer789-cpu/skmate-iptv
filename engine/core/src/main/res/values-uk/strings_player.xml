@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="player_trailer_exit">Вийти</string>
+    <string name="player_trailer_progress"><xliff:g id="current">%1$s</xliff:g> / <xliff:g id="duration">%2$s</xliff:g></string>
+    <string name="player_zoom_fit_screen">Вписати в екран</string>
+    <string name="player_zoom_fill_crop">Заповнити / обрізати</string>
+    <string name="player_zoom_stretch">Розтягнути</string>
+    <string name="player_zoom_original">Оригінальний розмір (1:1)</string>
+    <string name="player_zoom_force_16_9">Примусово 16:9</string>
+    <string name="player_zoom_force_4_3">Примусово 4:3</string>
+    <string name="player_mini_top_left">Зверху ліворуч</string>
+    <string name="player_mini_top_center">Зверху по центру</string>
+    <string name="player_mini_top_right">Зверху праворуч</string>
+    <string name="player_mini_bottom_left">Знизу ліворуч</string>
+    <string name="player_mini_bottom_center">Знизу по центру</string>
+    <string name="player_mini_bottom_right">Знизу праворуч</string>
+    <string name="player_channel_label">КАНАЛ</string>
+    <string name="player_at_live_edge">● Поточна позиція ефіру</string>
+    <string name="player_behind_live">● <xliff:g id="offset">%1$s</xliff:g> до прямого ефіру</string>
+    <string name="player_live_offset">−<xliff:g id="offset">%1$s</xliff:g></string>
+    <string name="player_go_live">До ефіру</string>
+    <string name="player_timeshift_resume_title">Продовжити з того самого місця?</string>
+    <string name="player_timeshift_resume_message">Поки вас не було, канал зберігався.</string>
+    <string name="player_previous_channel">Попередній канал</string>
+    <string name="player_next_channel_in_list">Наступний канал</string>
+    <string name="player_previous_channel_in_list">Попередній канал у списку</string>
+    <string name="player_live_scrub_at"><xliff:g id="time">%1$s</xliff:g> · <xliff:g id="programme">%2$s</xliff:g></string>
+    <string name="player_tool_volume">Гучність</string>
+    <string name="player_tool_brightness">Яскравість</string>
+    <string name="player_skip_back">Назад</string>
+    <string name="player_skip_forward">Уперед</string>
+    <string name="player_tool_audio">Звук</string>
+    <string name="player_tool_subtitles">Субтитри</string>
+    <string name="player_tool_favorite">Обране</string>
+    <string name="player_tool_catchup">Архів</string>
+    <string name="player_tool_speed">Швидкість</string>
+    <string name="player_tool_aspect">Формат</string>
+    <string name="player_tool_quality">Якість</string>
+    <string name="player_tool_mini">Міні</string>
+    <string name="player_tool_audio_only">Лише звук</string>
+    <string name="player_tool_engine">Плеєр</string>
+    <string name="player_tool_info">Відомості</string>
+    <string name="player_tool_report">Звіт</string>
+    <string name="player_channel_not_found">Канал не знайдено</string>
+    <string name="player_channel_number_entry">Номер каналу</string>
+    <string name="player_multiple_channels">Знайдено кілька каналів</string>
+    <string name="player_tune_failed">Не вдалося перемкнутися</string>
+    <string name="player_playback_error">Помилка відтворення</string>
+    <string name="player_raw_error">помилка: <xliff:g id="error">%1$s</xliff:g></string>
+    <string name="player_audio_track">Звукова доріжка</string>
+    <string name="player_subtitles">Субтитри</string>
+    <string name="player_subtitle_timing">Затримка субтитрів</string>
+    <string name="player_add_subtitles">ДОДАТИ СУБТИТРИ</string>
+    <string name="player_adjust">НАЛАШТУВАННЯ</string>
+    <string name="player_search_subtitles">Пошук в OpenSubtitles</string>
+    <string name="player_select_local_subtitle">Вибрати локальний файл субтитрів</string>
+    <string name="player_no_tracks">Немає доступних доріжок.</string>
+    <string name="player_image_track"><xliff:g id="label">%1$s</xliff:g> · графічні</string>
+    <string name="player_av_sync">Синхронізація аудіо та відео</string>
+    <string name="player_av_sync_remember">Запам\'ятати цю затримку</string>
+    <string name="player_no_offset">Без затримки</string>
+    <string name="player_subtitles_later">Субтитри показуються пізніше</string>
+    <string name="player_subtitles_earlier">Субтитри показуються раніше</string>
+    <string name="player_delay_zero">0 мс</string>
+    <string name="player_delay_positive">+<xliff:g id="ms">%1$d</xliff:g> мс</string>
+    <string name="player_delay_negative"><xliff:g id="ms">%1$d</xliff:g> мс</string>
+    <string name="player_speed_normal">1.0x (звичайна)</string>
+    <string name="player_speed_normal_short">1.0x</string>
+    <string name="player_speed"><xliff:g id="speed">%1$s</xliff:g>x</string>
+    <string name="player_next_episode">Наступна серія через <xliff:g id="seconds">%1$d</xliff:g> с</string>
+    <string name="player_play_now">Дивитися зараз</string>
+    <string name="player_volume">Гучність</string>
+    <string name="player_unmute">Увімкнути звук</string>
+    <string name="player_mute">Вимкнути звук</string>
+    <string name="player_percent"><xliff:g id="value">%1$d</xliff:g>%%</string>
+    <string name="player_duration_minutes"><xliff:g id="minutes">%1$d</xliff:g> хв</string>
+    <string name="player_season_number">Сезон <xliff:g id="season">%1$d</xliff:g></string>
+    <string name="player_episode_number">Серія <xliff:g id="episode">%1$d</xliff:g></string>
+    <string name="player_episode_context_title"><xliff:g id="title">%1$s</xliff:g> · S<xliff:g id="season">%2$d</xliff:g>E<xliff:g id="episode">%3$d</xliff:g></string>
+    <string name="player_channel_number">#<xliff:g id="number">%1$s</xliff:g></string>
+    <string name="player_live">ЕФІР</string>
+    <string name="player_subtitle_delay_zero">0.0 с</string>
+    <string name="player_subtitle_delay_positive">+<xliff:g id="seconds">%1$.1f</xliff:g> с</string>
+    <string name="player_subtitle_delay_negative">−<xliff:g id="seconds">%1$.1f</xliff:g> с</string>
+    <string name="player_time_progress"><xliff:g id="position">%1$s</xliff:g> / <xliff:g id="duration">%2$s</xliff:g></string>
+    <string name="player_time_remaining">−<xliff:g id="time">%1$s</xliff:g></string>
+    <string name="player_switch_exo">Перемкнено на ExoPlayer</string>
+    <string name="player_switch_mpv">Перемкнено на mpv</string>
+    <string name="player_smoothness_hint">Цей канал втрачає кадри. Перемикання плеєра на mpv може зробити відтворення плавнішим.</string>
+    <string name="player_error_image_subtitle_audio">Ці субтитри не підтримуються</string>
+    <string name="player_error_both_engines_exo_first">Цей телевізор не підтримує формат</string>
+    <string name="player_error_both_engines_mpv_first">Формат не підтримується (<xliff:g id="error">%1$s</xliff:g>)</string>
+    <string name="player_error_stream_link">Портал не надав посилання на потік</string>
+    <string name="player_error_not_streaming">Відео не підготовлено для онлайн-перегляду</string>
+    <string name="player_error_lost_connection">Зв\'язок із каналом втрачено</string>
+    <string name="player_error_channel">Канал не відкрився</string>
+    <string name="player_error_exo_decode">Формат не підтримується (<xliff:g id="error">%1$s</xliff:g>)</string>
+    <string name="player_error_exo_play">Потік не відтворюється (<xliff:g id="error">%1$s</xliff:g>)</string>
+    <string name="player_error_image_format">Ці субтитри не підтримуються</string>
+    <string name="player_error_image_show">Субтитри не показуються</string>
+    <string name="player_external_could_not_open">Не вдалося відкрити цей потік.</string>
+    <string name="player_external_not_found">Зовнішній плеєр не знайдено — встановіть VLC або MX Player.</string>
+    <string name="player_error_audio_no_video">Є звук, але немає зображення</string>
+    <string name="player_error_file_corrupt">Файл пошкоджено</string>
+    <string name="player_error_multiple_videos">Відео недоступні</string>
+    <string name="player_error_decoder_busy">Декодер зайнятий, спробуйте за хвилину</string>
+    <string name="player_error_no_internet">Немає інтернету</string>
+    <string name="player_error_stream_unavailable">Потік недоступний — <xliff:g id="hint">%1$s</xliff:g></string>
+    <string name="player_error_account_in_use">Обліковий запис зайнятий іншим пристроєм</string>
+    <string name="player_error_mpv_open_decode">Файл не відкривається</string>
+    <string name="player_error_mpv_stream_never_started">Потік не запустився</string>
+    <string name="player_error_surround">Звук перемкнено на стерео</string>
+    <string name="player_error_hardware_fallback">Телевізор не може відтворити <xliff:g id="resolution">%1$s</xliff:g></string>
+    <string name="player_error_hardware_disabled">Потрібне апаратне декодування <xliff:g id="resolution">%1$s</xliff:g></string>
+    <string name="player_error_custom_user_agent">вкажіть User-Agent плейлиста</string>
+    <string name="player_reason_decoder_busy">Декодер зайнятий</string>
+    <string name="player_reason_decoder_transient">Збій декодера, повторіть</string>
+    <string name="player_reason_unsupported_video">Формат відео не підтримується</string>
+    <string name="player_reason_decoder_memory">Бракує пам\'яті</string>
+    <string name="player_reason_drm">Захищений потік (DRM)</string>
+    <string name="player_reason_http_509">Забагато потоків одночасно (509)</string>
+    <string name="player_reason_http_403">Доступ заборонено (403)</string>
+    <string name="player_reason_http_401">Неправильний логін (401)</string>
+    <string name="player_reason_http_404">Потік не знайдено (404)</string>
+    <string name="player_reason_http_400">Посилання застаріло (400)</string>
+    <string name="player_reason_ssl">Помилка сертифіката</string>
+    <string name="player_reason_format">Потік пошкоджено</string>
+    <string name="player_reason_network">Немає зв\'язку з провайдером</string>
+    <string name="player_reason_audio">Звук не підтримується</string>
+    <string name="player_audio_track_number">Звукова доріжка <xliff:g id="number">%1$d</xliff:g></string>
+    <string name="player_subtitle_track_number">Субтитри <xliff:g id="number">%1$d</xliff:g></string>
+    <string name="player_metadata_separator">" · "</string>
+    <string name="player_stream_info">Інформація про потік</string>
+    <string name="player_stream_engine">Рушій</string>
+    <string name="player_stream_format">Формат</string>
+    <string name="player_stream_source">Джерело</string>
+    <string name="player_stream_video">Відео</string>
+    <string name="player_stream_hdr">HDR</string>
+    <string name="player_stream_hdr10_pq">HDR10 (PQ)</string>
+    <string name="player_stream_hlg">HLG</string>
+    <string name="player_stream_sdr">SDR</string>
+    <string name="player_stream_interlacing">Черезрядковість</string>
+    <string name="player_stream_progressive">Ні (прогресивна)</string>
+    <string name="player_stream_deinterlaced_by_player">Черезрядкова · усунуто плеєром</string>
+    <string name="player_stream_deinterlaced_by_device">Черезрядкова · усунуто пристроєм</string>
+    <string name="player_stream_not_deinterlaced">Черезрядкова · не усунуто</string>
+    <string name="player_stream_bitrate">Бітрейт</string>
+    <string name="player_stream_decoder">Декодер</string>
+    <string name="player_stream_audio">Аудіо</string>
+    <string name="player_stream_buffer">Буфер</string>
+    <string name="player_stream_engine_exo_preferred">ExoPlayer (пріоритетний)</string>
+    <string name="player_stream_engine_exo_fallback">ExoPlayer (резервний після збою mpv)</string>
+    <string name="player_stream_engine_exo_image_subtitle">ExoPlayer (передача для показу графічних субтитрів)</string>
+    <string name="player_stream_fps"><xliff:g id="fps">%1$.2f</xliff:g> кадр/с</string>
+    <string name="player_stream_bit_depth"><xliff:g id="bits">%1$d</xliff:g> біт</string>
+    <string name="player_stream_mbps"><xliff:g id="value">%1$s</xliff:g> Мбіт/с</string>
+    <string name="player_stream_khz"><xliff:g id="value">%1$s</xliff:g> кГц</string>
+    <string name="player_stream_kbps"><xliff:g id="value">%1$s</xliff:g> кбіт/с</string>
+    <string name="player_stream_seconds"><xliff:g id="value">%1$s</xliff:g> с у буфері</string>
+    <string name="player_audio_only_title">Лише звук</string>
+    <string name="player_audio_only_body">Канал без зображення</string>
+    <string name="player_audio_mono">моно</string>
+    <string name="player_audio_stereo">стерео</string>
+    <plurals name="player_audio_channels">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> канал</item>
+        <item quantity="few"><xliff:g id="count">%1$d</xliff:g> канали</item>
+        <item quantity="many"><xliff:g id="count">%1$d</xliff:g> каналів</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> каналів</item>
+    </plurals>
+    <plurals name="player_stream_dropped_frames">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> кадр пропущено</item>
+        <item quantity="few"><xliff:g id="count">%1$d</xliff:g> кадри пропущено</item>
+        <item quantity="many"><xliff:g id="count">%1$d</xliff:g> кадрів пропущено</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> кадрів пропущено</item>
+    </plurals>
+    <string name="player_decoder_hardware">апаратний декодер</string>
+    <string name="player_decoder_software">програмний декодер</string>
+    <string name="player_decoder_direct">прямий</string>
+    <string name="player_decoder_gpu">GPU</string>
+    <string name="player_subtitles_search_title">Пошук в OpenSubtitles</string>
+    <string name="player_subtitles_working">Обробка…</string>
+    <string name="player_subtitles_edit_search">Змінити запит</string>
+    <string name="player_subtitles_title_label">Назва</string>
+    <string name="player_subtitles_delete_title">Видалити субтитри OpenSub</string>
+    <string name="player_subtitles_sign_in">Увійти</string>
+    <string name="player_subtitles_sign_out">Вийти</string>
+    <string name="player_subtitles_account">Обліковий запис</string>
+    <string name="player_subtitles_username">Ім\'я користувача</string>
+    <string name="player_subtitles_password">Пароль</string>
+    <string name="player_subtitles_stay_signed_in">Залишатися в системі</string>
+    <string name="player_subtitles_sign_in_title">Вхід в OpenSubtitles</string>
+    <string name="player_subtitles_connect_description">Під\'єднайте обліковий запис OpenSubtitles для цього профілю.</string>
+    <string name="player_subtitles_contacting">Під\'єднання до OpenSubtitles…</string>
+    <string name="player_subtitles_api_notice">Цей продукт використовує API OpenSubtitles, але не схвалений і не сертифікований OpenSubtitles.</string>
+    <string name="player_subtitles_delete_description">Видалити субтитри, завантажені для фільмів і серіалів.</string>
+    <string name="player_subtitles_delete_login_message">Видаляє з цього пристрою дані для входу в OpenSubtitles для поточного профілю. Уже завантажені субтитри залишаться доступними офлайн.</string>
+    <string name="player_subtitles_delete_action">Видалити субтитри</string>
+    <string name="player_subtitles_downloads">Завантаження</string>
+    <string name="player_subtitles_vip">VIP</string>
+    <string name="player_subtitles_refresh">Оновити</string>
+    <string name="player_subtitles_sign_in_to_use">Використовуйте свій обліковий запис opensubtitles.com. Його можна створити безкоштовно.</string>
+    <plurals name="player_subtitles_remaining">
+        <item quantity="one"><xliff:g id="remaining">%1$d</xliff:g> завантаження з <xliff:g id="total">%2$d</xliff:g> залишилося на сьогодні</item>
+        <item quantity="few"><xliff:g id="remaining">%1$d</xliff:g> завантаження з <xliff:g id="total">%2$d</xliff:g> залишилося на сьогодні</item>
+        <item quantity="many"><xliff:g id="remaining">%1$d</xliff:g> завантажень із <xliff:g id="total">%2$d</xliff:g> залишилося на сьогодні</item>
+        <item quantity="other"><xliff:g id="remaining">%1$d</xliff:g> завантажень із <xliff:g id="total">%2$d</xliff:g> залишилося на сьогодні</item>
+    </plurals>
+    <plurals name="player_subtitles_remaining_short">
+        <item quantity="one"><xliff:g id="remaining">%1$d</xliff:g> завантаження залишилося на сьогодні</item>
+        <item quantity="few"><xliff:g id="remaining">%1$d</xliff:g> завантаження залишилося на сьогодні</item>
+        <item quantity="many"><xliff:g id="remaining">%1$d</xliff:g> завантажень залишилося на сьогодні</item>
+        <item quantity="other"><xliff:g id="remaining">%1$d</xliff:g> завантажень залишилося на сьогодні</item>
+    </plurals>
+    <plurals name="player_subtitles_remaining_reset">
+        <item quantity="one"><xliff:g id="remaining">%1$d</xliff:g> завантаження залишилося на сьогодні · скидання через <xliff:g id="reset">%2$s</xliff:g></item>
+        <item quantity="few"><xliff:g id="remaining">%1$d</xliff:g> завантаження залишилося на сьогодні · скидання через <xliff:g id="reset">%2$s</xliff:g></item>
+        <item quantity="many"><xliff:g id="remaining">%1$d</xliff:g> завантажень залишилося на сьогодні · скидання через <xliff:g id="reset">%2$s</xliff:g></item>
+        <item quantity="other"><xliff:g id="remaining">%1$d</xliff:g> завантажень залишилося на сьогодні · скидання через <xliff:g id="reset">%2$s</xliff:g></item>
+    </plurals>
+    <plurals name="player_subtitles_remaining_count">
+        <item quantity="one"><xliff:g id="remaining">%1$d</xliff:g> завантаження залишилося на сьогодні</item>
+        <item quantity="few"><xliff:g id="remaining">%1$d</xliff:g> завантаження залишилося на сьогодні</item>
+        <item quantity="many"><xliff:g id="remaining">%1$d</xliff:g> завантажень залишилося на сьогодні</item>
+        <item quantity="other"><xliff:g id="remaining">%1$d</xliff:g> завантажень залишилося на сьогодні</item>
+    </plurals>
+    <string name="player_subtitles_session">Термін дії сеансу з\'єднання обмежено. Вимкніть цей параметр, щоб зберігати лише тимчасовий сеанс.</string>
+    <string name="player_subtitles_free_description_full">OpenSubtitles — безкоштовний відкритий сервіс субтитрів спільноти. Увійдіть за допомогою власного облікового запису opensubtitles.com; його можна створити безкоштовно. Це стосується лише поточного профілю.</string>
+    <string name="player_subtitles_session_expired">Увійдіть в OpenSubtitles знову</string>
+    <string name="player_subtitles_account_needed">Потрібен обліковий запис OpenSubtitles\n\nЩоб шукати й завантажувати субтитри, увійдіть у розділі «Налаштування → Відеоплеєр → Субтитри → OpenSubtitles». OpenSubtitles — безкоштовний відкритий сервіс спільноти: будь-хто може безкоштовно створити обліковий запис на opensubtitles.com.</string>
+    <string name="player_subtitles_show_all_languages">Показати всі мови</string>
+    <string name="player_subtitles_all_languages">Усі мови</string>
+    <string name="player_subtitles_try_again">Повторити</string>
+    <string name="player_subtitles_limit_reached">Досягнуто денного ліміту пошуку субтитрів. Спробуйте знову завтра.</string>
+    <string name="player_subtitles_network_error">Немає зв\'язку з OpenSubtitles</string>
+    <string name="player_subtitles_subtitle">Субтитри</string>
+    <string name="player_subtitles_trusted">Надійний</string>
+    <string name="player_subtitles_sdh">SDH</string>
+    <string name="player_subtitles_ai">AI</string>
+    <plurals name="player_subtitles_download_count">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> завантаження</item>
+        <item quantity="few"><xliff:g id="count">%1$d</xliff:g> завантаження</item>
+        <item quantity="many"><xliff:g id="count">%1$d</xliff:g> завантажень</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> завантажень</item>
+    </plurals>
+    <string name="player_subtitles_tags_separator">" · "</string>
+    <string name="player_subtitles_search">Шукати</string>
+    <string name="player_subtitles_connected_as">Виконано вхід як</string>
+    <string name="player_subtitles_connected_user">Виконано вхід як <xliff:g id="username">%1$s</xliff:g></string>
+    <string name="player_subtitles_resets">Скидання</string>
+    <string name="player_subtitles_free_account">Безкоштовний</string>
+    <string name="player_subtitles_enter_credentials">Введіть ім\'я користувача та пароль OpenSubtitles.</string>
+    <string name="player_subtitles_invalid_credentials">Неправильний логін OpenSubtitles</string>
+    <string name="player_subtitles_sign_in_network_error">Немає зв\'язку з OpenSubtitles</string>
+    <string name="player_subtitles_sign_in_server_error">OpenSubtitles недоступний (<xliff:g id="code">%1$d</xliff:g>)</string>
+    <string name="player_subtitles_refresh_network_error">Немає зв\'язку з OpenSubtitles</string>
+    <string name="player_subtitles_no_matches_all_languages">Відповідних субтитрів не знайдено. Спробуйте змінити назву для пошуку.</string>
+    <string name="player_subtitles_no_matches_chosen_language">Відповідних субтитрів вибраною мовою не знайдено.</string>
+    <string name="player_subtitles_search_language">Мова пошуку</string>
+    <string name="player_reason_software_fallback">Програмне декодування</string>
+    <string name="player_reason_copy_mode_fallback">Режим копіювання</string>
+    <string name="player_reason_archive_software_fallback">Архів у програмному режимі</string>
+    <string name="player_reason_stereo_fallback">Звук у стерео</string>
+    <string name="player_reason_one_session_provider">Провайдер дозволяє один потік</string>
+    <string name="player_reason_mpv_handoff">Канал відкрито в mpv</string>
+    <string name="player_reason_stream_report">Звіт про потік</string>
+    <string name="player_stream_audio_output">Аудіовихід</string>
+    <string name="player_stream_live_buffer">Буфер прямого ефіру</string>
+    <string name="player_stream_audio_passthrough">наскрізне передавання (декодує телевізор/ресивер)</string>
+    <string name="player_stream_audio_decoded_in_app">декодується в додатку</string>
+    <string name="player_stream_audio_pcm"><xliff:g id="channels">%1$s</xliff:g> PCM</string>
+    <string name="player_stream_multichannel_allowed">багатоканальний режим дозволено</string>
+    <string name="player_stream_fell_back">перехід на резервний варіант: <xliff:g id="reason">%1$s</xliff:g></string>
+    <string name="player_stream_preroll_video">попередня буферизація <xliff:g id="seconds">%1$s</xliff:g> с відео</string>
+    <string name="player_stream_preroll_off">попередня буферизація вимкнена</string>
+    <string name="player_stream_depth">глибина <xliff:g id="seconds">%1$s</xliff:g> с</string>
+    <string name="player_stream_readahead">випереджальне читання <xliff:g id="seconds">%1$s</xliff:g> с</string>
+    <string name="player_stream_playlist_override">перевизначення плейлистом</string>
+    <string name="player_error_hardware_format">Немає підтримки <xliff:g id="codec">%2$s</xliff:g> <xliff:g id="resolution">%1$s</xliff:g></string>
+    <string name="player_report_saved">Звіт про потік збережено в журналі відтворення</string>
+    <string name="player_subtitles_filter_title">Фільтр за мовою</string>
+    <string name="player_subtitles_filter_description">Вимк. — показує всі мови, якими в OpenSubtitles є субтитри для цієї назви, щоб ви могли вибрати з повного списку. Увімк. — показує лише вибрану вами мову.</string>
+    <string name="player_subtitles_search_language_description">У результатах пошуку будуть лише субтитри цією мовою. Ви все одно можете натиснути «Усі мови» в результатах, щоб переглянути все для одного пошуку.</string>
+    <string name="player_subtitles_language_not_set">Не вибрано</string>
+    <string name="player_frame_rate_prompt_title">На цьому каналі можливі ривки зображення</string>
+    <string name="player_frame_rate_prompt_description">Канал відтворюється зі швидкістю <xliff:g id="fps">%1$d</xliff:g> fps, а ваш телевізор працює на частоті <xliff:g id="current_hz">%2$d</xliff:g> Гц, тому не може показувати ці кадри рівномірно — рух виглядає трохи переривчастим.\n\nАвтоперемикання частоти кадрів переводить телевізор на <xliff:g id="target_hz">%3$d</xliff:g> Гц під час перегляду, а потім повертає назад. Деякі телевізори на мить гаснуть під час зміни частоти; ви можете знову вимкнути цю функцію в розділі «Налаштування» → «Зображення» → «Частота кадрів».</string>
+    <string name="player_frame_rate_turn_on">Увімкнути</string>
+    <string name="player_reason_live_fallback">Ефір на резервному плеєрі</string>
+    <string name="player_reason_live_no_fallback">Ефір не запустився</string>
+    <string name="player_provider_retry_after">HTTP <xliff:g id="code">%1$d</xliff:g>: <xliff:g id="reason">%2$s</xliff:g> Повторна спроба через <xliff:g id="seconds">%3$d</xliff:g> с.</string>
+    <string name="player_provider_busy">Провайдер зайнятий.</string>
+    <string name="player_reconnecting">Трансляцію перервано. Повторне під\'єднання…</string>
+    <string name="player_error_data_saver">Увімкнено заощадження трафіку</string>
+    <string name="player_sleep_timer">Таймер сну</string>
+    <string name="player_sleep_timer_end_of_programme">Кінець передачі</string>
+    <string name="player_sleep_timer_end_of_movie">Кінець фільму</string>
+    <string name="player_sleep_timer_end_of_episode">Кінець серії</string>
+    <string name="player_sleep_timer_remaining">Зупиниться через <xliff:g id="time">%1$s</xliff:g></string>
+    <string name="player_sleep_timer_screen_off">Також вимикати екран</string>
+    <string name="player_sleep_timer_screen_off_explanation">Використовується лише для вимкнення екрана після завершення таймера й більше ні для чого.</string>
+    <string name="player_sleep_timer_screen_off_unavailable">Цей пристрій не дозволяє додаткам вимикати екран.</string>
+    <string name="player_pip_expand">Розгорнути</string>
+    <string name="player_error_cast_unsupported">Пристрій не підтримує цей потік</string>
+    <string name="player_cast_playing_on">Відтворюється на <xliff:g id="device">%1$s</xliff:g></string>
+    <string name="multiview_button">Мультиекран</string>
+    <string name="multiview_add_channel">Додати канал</string>
+    <string name="multiview_refused_single">Провайдер дозволяє лише один потік одночасно.</string>
+    <string name="multiview_refused_single_recording">Провайдер дозволяє лише один потік одночасно, і його займає запис.</string>
+    <plurals name="multiview_refused_all_in_use">
+        <item quantity="one">Провайдер дозволяє <xliff:g id="count">%1$d</xliff:g> потік одночасно, і він зайнятий.</item>
+        <item quantity="few">Провайдер дозволяє <xliff:g id="count">%1$d</xliff:g> потоки одночасно, і всі вони зайняті.</item>
+        <item quantity="many">Провайдер дозволяє <xliff:g id="count">%1$d</xliff:g> потоків одночасно, і всі вони зайняті.</item>
+        <item quantity="other">Провайдер дозволяє <xliff:g id="count">%1$d</xliff:g> потоків одночасно, і всі вони зайняті.</item>
+    </plurals>
+    <plurals name="multiview_refused_all_in_use_recording">
+        <item quantity="one">Провайдер дозволяє <xliff:g id="count">%1$d</xliff:g> потік одночасно. Із них записують <xliff:g id="recording">%2$d</xliff:g>.</item>
+        <item quantity="few">Провайдер дозволяє <xliff:g id="count">%1$d</xliff:g> потоки одночасно. Із них записують <xliff:g id="recording">%2$d</xliff:g>.</item>
+        <item quantity="many">Провайдер дозволяє <xliff:g id="count">%1$d</xliff:g> потоків одночасно. Із них записують <xliff:g id="recording">%2$d</xliff:g>.</item>
+        <item quantity="other">Провайдер дозволяє <xliff:g id="count">%1$d</xliff:g> потоків одночасно. Із них записують <xliff:g id="recording">%2$d</xliff:g>.</item>
+    </plurals>
+    <string name="multiview_refused_reserved">Одне під\'єднання залишається вільним, щоб ви могли продовжувати перегляд. Змініть це в налаштуваннях, щоб записувати на всіх під\'єднаннях.</string>
+    <string name="multiview_decoder_exhausted">Телевізор не витримує ще один канал</string>
+    <string name="multiview_decoder_exhausted_mobile">Пристрій не витримує ще один канал</string>
+    <string name="multiview_tile_change_channel">Змінити канал</string>
+    <string name="multiview_tile_fullscreen">На весь екран</string>
+    <string name="multiview_tile_remove">Прибрати плитку</string>
+    <string name="multiview_audio_tile">Звук іде з цієї плитки</string>
+    <string name="multiview_add_to">Додати в мультиекран</string>
+    <string name="multiview_added">Збережено для мультиекрана · <xliff:g id="count">%1$d</xliff:g> із <xliff:g id="total">%2$d</xliff:g>. Увімкніть канал, щоб відкрити сітку.</string>
+    <string name="multiview_tile_sound_only">Лише звук</string>
+    <string name="multiview_tile_show_picture">Показати зображення</string>
+    <string name="multiview_sound_only_note">Лише звук — усе одно займає один потік провайдера</string>
+    <string name="player_trailer_skip">Перемотка 10 с</string>
+    <string name="player_trailer_blocked_title">Цей трейлер не можна відтворити в SkMate IPTV</string>
+    <string name="player_trailer_blocked_body">Власник дозволяє відтворення лише на YouTube.</string>
+    <string name="player_trailer_open_youtube">Відкрити в YouTube</string>
+    <string name="player_error_title_signal">Канал не відповідає</string>
+    <string name="player_error_title_internet">Немає інтернету</string>
+    <string name="player_error_title_device">Не вдається показати відео</string>
+    <string name="player_stream_fps_whole"><xliff:g id="fps">%1$d</xliff:g> кадр/с</string>
+</resources>

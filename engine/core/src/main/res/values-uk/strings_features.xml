@@ -1,0 +1,645 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="profiles_pin">PIN</string>
+    <string name="profiles_new">Новий профіль</string>
+    <string name="profiles_edit">Змінити профіль</string>
+    <string name="profiles_name">Ім\'я</string>
+    <string name="profiles_name_hint">Наприклад, Олексій</string>
+    <string name="profiles_avatar">АВАТАР</string>
+    <string name="profiles_avatar_own_picture">Власне зображення</string>
+    <string name="profiles_avatar_own_picture_sub">Фото замість аватара: з цього телевізора або з телефона.</string>
+    <string name="profiles_kids">Дитячий профіль</string>
+    <string name="profiles_kids_description">Спрощений і безпечний перегляд</string>
+    <string name="profiles_remove_pin">Прибрати блокування за допомогою PIN</string>
+    <string name="profiles_no_pin">Цей профіль відкривається без PIN</string>
+    <string name="profiles_change_pin">Змінити PIN (порожньо = залишити поточний)</string>
+    <string name="profiles_optional_pin">PIN (необов\'язково)</string>
+    <string name="profiles_pin_digits">4–6 цифр</string>
+    <string name="profiles_pin_placeholder">····</string>
+    <string name="profiles_name_taken">Це ім\'я вже зайняте — будь ласка, виберіть інше.</string>
+    <string name="profiles_create">Створити</string>
+    <string name="profiles_save">Зберегти</string>
+    <string name="profiles_gate_title">Хто дивиться?</string>
+    <string name="profiles_gate_subtitle">У кожного профілю своє обране та своя історія</string>
+    <string name="profiles_wrong_pin">Неправильний PIN — спробуйте ще раз</string>
+    <string name="profiles_enter_pin"><xliff:g id="name">%1$s</xliff:g> — введіть PIN</string>
+    <string name="profiles_kids_badge">ДИТЯЧИЙ</string>
+    <string name="profiles_add">Додати профіль</string>
+    <string name="profiles_title">Профілі</string>
+    <string name="profiles_delete_title">Видалити «<xliff:g id="name">%1$s</xliff:g>»?</string>
+    <string name="profiles_delete_message">Цей профіль, його обране та історія будуть видалені. Джерела збережуться.</string>
+    <string name="profiles_kids_tag">Дитячий</string>
+    <string name="profiles_locked_tag">Заблоковано за допомогою PIN</string>
+    <string name="search_title">Пошук</string>
+    <string name="search_continue">Продовжити перегляд</string>
+    <string name="search_unwatched">Не переглянуто</string>
+    <string name="search_recent">Нещодавні пошукові запити</string>
+    <string name="search_nothing_in_list">У <xliff:g id="list">%1$s</xliff:g> поки що нічого немає.</string>
+    <string name="search_clear">Очистити</string>
+    <string name="search_jump_to">Перейти</string>
+    <string name="search_open_series">Відкрити серіал</string>
+    <string name="search_movie">Фільм</string>
+    <string name="search_series">Серіал</string>
+    <string name="search_channels">Канали</string>
+    <string name="search_on_tv">Телепередачі</string>
+    <string name="search_go_to_channel">До каналу</string>
+    <string name="search_go_to_movie">До фільму</string>
+    <string name="search_clear_recent">Очистити нещодавні запити</string>
+    <string name="search_field_hint">Канал, передача або фільм</string>
+    <string name="search_in_progress">Шукаємо канали, передачі, фільми та серіали…</string>
+    <string name="sports_board_search">Пошук за передачами та каналами</string>
+    <string name="sports_board_all_countries">Усі країни</string>
+    <string name="sports_board_sort_time">За часом початку</string>
+    <string name="sports_board_sort_title">За назвою А–Я</string>
+    <string name="sports_board_sort_channel">За каналом А–Я</string>
+    <string name="sports_board_looking">Шукаємо спорт на ваших каналах…</string>
+    <string name="sports_board_nothing_filtered">За цими фільтрами нічого немає.</string>
+    <string name="sports_board_sort_relevance">За релевантністю</string>
+    <string name="sports_board_more">Ще</string>
+    <string name="sports_board_country_title">Країна</string>
+    <string name="sports_board_sort_title_menu">Сортування</string>
+    <string name="search_caption_channels">Пошук за каналами</string>
+    <string name="search_caption_programs">Пошук</string>
+    <string name="search_caption_guide">Пошук у телегіді</string>
+    <string name="search_caption_movies">Пошук за фільмами</string>
+    <string name="search_caption_series">Пошук за серіалами</string>
+    <string name="search_caption_layout">У будь-якій розкладці</string>
+    <string name="search_card_title">Знаходьте все у своїх плейлистах</string>
+    <string name="search_card_body">Канали, фільми та серіали з усіх показаних плейлистів. Виберіть результат, щоб одразу перейти до нього, а там — дивитися, завантажити або відкрити його параметри. Передачі, які йдуть зараз або пізніше сьогодні, також знаходяться за назвою.</string>
+    <string name="search_nothing_found">Нічого не знайдено за запитом «<xliff:g id="query">%1$s</xliff:g>»</string>
+    <string name="search_nothing_found_body">Пошук виконується за назвами каналів, фільмів і серіалів у показаних плейлистах. Приховані категорії не переглядаються. Передачі шукаються за назвою в завантаженій телепрограмі.</string>
+    <string name="search_query_quoted">«<xliff:g id="query">%1$s</xliff:g>»</string>
+    <plurals name="search_result_count">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> результат</item>
+        <item quantity="few"><xliff:g id="count">%1$d</xliff:g> результати</item>
+        <item quantity="many"><xliff:g id="count">%1$d</xliff:g> результатів</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> результатів</item>
+    </plurals>
+    <plurals name="search_all_channels">
+        <item quantity="one">Увесь <xliff:g id="count">%1$d</xliff:g> канал</item>
+        <item quantity="few">Усі <xliff:g id="count">%1$d</xliff:g> канали</item>
+        <item quantity="many">Усі <xliff:g id="count">%1$d</xliff:g> каналів</item>
+        <item quantity="other">Усі <xliff:g id="count">%1$d</xliff:g> каналів</item>
+    </plurals>
+    <string name="profiles_default_name">Профіль</string>
+    <string name="launcher_recent_live_title">Нещодавні ефіри</string>
+    <string name="launcher_recent_live_description">Канали, які ви нещодавно дивилися в прямому ефірі</string>
+    <string name="launcher_movie_type">Фільм</string>
+    <string name="launcher_episode_number">Серія <xliff:g id="episode">%1$d</xliff:g></string>
+    <string name="home_no_preview">Поки що нічого показувати.</string>
+    <string name="home_no_rows">Усі ряди на головному екрані приховано.</string>
+    <string name="home_enable_rows">Увімкніть ряди в розділі «Налаштування» → «Головний екран».</string>
+    <string name="home_start_watching">Почніть дивитися, і тут з\'явиться ваша активність.</string>
+    <string name="home_continue_empty">Контент для продовження перегляду з\'явиться тут, щойно стане доступною історія відтворення.</string>
+    <string name="home_last_watched_now">Останній перегляд: щойно</string>
+    <plurals name="home_last_watched_minutes">
+        <item quantity="one">Останній перегляд: <xliff:g id="count">%1$d</xliff:g> хвилину тому</item>
+        <item quantity="few">Останній перегляд: <xliff:g id="count">%1$d</xliff:g> хвилини тому</item>
+        <item quantity="many">Останній перегляд: <xliff:g id="count">%1$d</xliff:g> хвилин тому</item>
+        <item quantity="other">Останній перегляд: <xliff:g id="count">%1$d</xliff:g> хвилин тому</item>
+    </plurals>
+    <plurals name="home_last_watched_hours">
+        <item quantity="one">Останній перегляд: <xliff:g id="count">%1$d</xliff:g> годину тому</item>
+        <item quantity="few">Останній перегляд: <xliff:g id="count">%1$d</xliff:g> години тому</item>
+        <item quantity="many">Останній перегляд: <xliff:g id="count">%1$d</xliff:g> годин тому</item>
+        <item quantity="other">Останній перегляд: <xliff:g id="count">%1$d</xliff:g> годин тому</item>
+    </plurals>
+    <plurals name="home_last_watched_days">
+        <item quantity="one">Останній перегляд: <xliff:g id="count">%1$d</xliff:g> день тому</item>
+        <item quantity="few">Останній перегляд: <xliff:g id="count">%1$d</xliff:g> дні тому</item>
+        <item quantity="many">Останній перегляд: <xliff:g id="count">%1$d</xliff:g> днів тому</item>
+        <item quantity="other">Останній перегляд: <xliff:g id="count">%1$d</xliff:g> днів тому</item>
+    </plurals>
+    <string name="home_row_cards">Картки</string>
+    <string name="home_row_keep_watching">Продовжити перегляд</string>
+    <string name="home_row_continue_movies">Продовжити перегляд фільмів</string>
+    <string name="home_row_continue_series">Продовжити перегляд серіалів</string>
+    <string name="home_row_recent_channels">Нещодавні канали</string>
+    <string name="home_row_favorite_channels">Обрані канали</string>
+    <string name="home_row_favorite_movies">Обрані фільми</string>
+    <string name="home_row_favorite_series">Обрані серіали</string>
+    <string name="home_row_on_now">Зараз в ефірі</string>
+    <string name="home_row_hero_description">Великий ряд попереднього перегляду у верхній частині екрана</string>
+    <string name="home_row_continue_movies_description">Фільми зі збереженою позицією</string>
+    <string name="home_row_continue_series_description">Серії, перегляд яких можна продовжити, або наступні серії</string>
+    <string name="home_row_recent_description">Канали прямого ефіру, які ви нещодавно дивилися</string>
+    <string name="home_row_favorite_description">Ваші обрані канали прямого ефіру</string>
+    <string name="home_row_favorite_movies_description">Ваші обрані фільми</string>
+    <string name="home_row_favorite_series_description">Ваші обрані серіали</string>
+    <string name="update_title">Оновлення додатка</string>
+    <string name="update_checking">Перевірка оновлень…</string>
+    <string name="update_whats_new">Що нового</string>
+    <string name="update_downloading">Завантаження оновлення… <xliff:g id="percent">%1$d</xliff:g>%%</string>
+    <string name="update_available">Доступне оновлення</string>
+    <string name="update_latest">У вас остання версія (v<xliff:g id="version">%1$s</xliff:g>).</string>
+    <string name="update_available_version">Доступна версія <xliff:g id="available">%1$s</xliff:g>, у вас <xliff:g id="current">%2$s</xliff:g>.</string>
+    <string name="update_installer">Після завершення завантаження відкриється системний інсталятор.</string>
+    <string name="update_later">Пізніше</string>
+    <string name="update_now">Оновити зараз</string>
+    <string name="update_try_again">Спробувати ще раз</string>
+    <string name="update_failed_check">Не вдалося перевірити наявність оновлень.</string>
+    <string name="update_failed_check_http">Перевірка оновлення не вдалася (<xliff:g id="code">%1$s</xliff:g>)</string>
+    <string name="update_no_compatible_apk">У випуску не знайдено пакета оновлення для цього пристрою.</string>
+    <string name="update_invalid_release_response">Сервер оновлень повернув некоректний опис випуску.</string>
+    <string name="update_failed_download">Не вдалося завантажити оновлення через збій мережевого запиту.</string>
+    <string name="update_failed_download_http">Завантаження не вдалося (<xliff:g id="code">%1$s</xliff:g>)</string>
+    <string name="update_empty_download">Сервер оновлень повернув порожній файл APK.</string>
+    <string name="update_install_failed">Інсталятор не відкрив файл</string>
+    <string name="update_not_enough_space">Недостатньо вільного місця для оновлення. Звільніть приблизно <xliff:g id="size">%1$s</xliff:g> і повторіть спробу.</string>
+    <string name="update_damaged_download">Оновлення завантажилося не повністю. Перевірте з\'єднання і повторіть спробу.</string>
+    <string name="update_install_rejected">Системний інсталятор відхилив оновлення: <xliff:g id="reason">%1$s</xliff:g></string>
+    <string name="update_ready">Версія <xliff:g id="available">%1$s</xliff:g> готова до встановлення, у вас <xliff:g id="current">%2$s</xliff:g>.</string>
+    <string name="update_install">Встановити</string>
+    <string name="update_downloaded">Оновлення завантажено</string>
+    <string name="update_background">Завантажується у фоні: дивіться далі, ми повідомимо, коли буде готово.</string>
+    <string name="update_conflict">Це оновлення несумісне зі встановленим додатком (інший підпис або старіша збірка). Встановіть його зі сторінки випуску.</string>
+    <string name="recovery_title">SkMate IPTV не вдалося відкрити базу даних</string>
+    <string name="recovery_data_safe_full">Ваші профілі, плейлисти, обране та історію НЕ видалено — стався збій оновлення бази даних, а дані досі зберігаються на цьому пристрої.\n\nБудь ласка, повідомте про це, щоб проблему можна було усунути, і додайте повідомлення нижче.</string>
+    <string name="recovery_retry">Спробувати ще раз</string>
+    <string name="recovery_backup_hint">Якщо у вас є файл резервної копії, можна скинути дані додатка, а потім відновити їх. Під час скидання видаляється все, що зберігається на цьому пристрої.</string>
+    <string name="recovery_confirm_reset">Підтвердження: видалити всі дані додатка</string>
+    <string name="recovery_reset">Скинути дані додатка (крайній захід)</string>
+    <string name="home_row_now_trending">Зараз у тренді</string>
+    <string name="home_row_trending_description">Показує 4–10 позицій, лише якщо тренди TMDB збігаються з фільмами або серіалами в каталозі вашого провайдера.</string>
+    <string name="home_trending_style">Оформлення трендів</string>
+    <string name="home_trending_style_hero">Детальна картка</string>
+    <string name="home_trending_style_posters">Лише постери</string>
+    <string name="home_trending_rank">№<xliff:g id="rank">%1$d</xliff:g> у трендах · <xliff:g id="section">%2$s</xliff:g></string>
+    <string name="home_trending_in_playlist">У ВАШОМУ ПЛЕЙЛИСТІ</string>
+    <string name="home_trending_style_full_bleed">На весь екран</string>
+    <string name="home_duration_hours_minutes"><xliff:g id="hours">%1$d</xliff:g> год <xliff:g id="minutes">%2$02d</xliff:g> хв</string>
+    <string name="home_time_left">залишилося <xliff:g id="duration">%1$s</xliff:g></string>
+    <string name="settings_trending_status_off">Розділ «Зараз у тренді» вимкнено.</string>
+    <string name="settings_trending_status_building">Розділ «Зараз у тренді» формується після синхронізації з провайдером.</string>
+    <string name="settings_trending_status_metadata_disabled">Для розділу «Зараз у тренді» потрібні метадані TMDB. Виберіть «Лише TMDB» або «Провайдер + TMDB».</string>
+    <string name="settings_trending_status_no_vod">Розділ «Зараз у тренді» приховано, оскільки в цього провайдера не ввімкнено фільми або серіали.</string>
+    <string name="settings_trending_status_no_matches">Розділ «Зараз у тренді» приховано, оскільки назви провайдера не збіглися з трендами.</string>
+    <string name="settings_trending_status_failed">Тренди не оновилися</string>
+    <string name="settings_trending_status_waiting">Завершіть синхронізацію з провайдером, щоб сформувати розділ «Зараз у тренді».</string>
+    <plurals name="settings_trending_status_below_threshold">
+        <item quantity="one">Розділ «Зараз у тренді» приховано, оскільки збіглася лише <xliff:g id="count">%1$d</xliff:g> назва провайдера. Потрібно щонайменше 4.</item>
+        <item quantity="few">Розділ «Зараз у тренді» приховано, оскільки збіглися лише <xliff:g id="count">%1$d</xliff:g> назви провайдера. Потрібно щонайменше 4.</item>
+        <item quantity="many">Розділ «Зараз у тренді» приховано, оскільки збіглося лише <xliff:g id="count">%1$d</xliff:g> назв провайдера. Потрібно щонайменше 4.</item>
+        <item quantity="other">Розділ «Зараз у тренді» приховано, оскільки збіглося лише <xliff:g id="count">%1$d</xliff:g> назв провайдера. Потрібно щонайменше 4.</item>
+    </plurals>
+    <plurals name="settings_trending_status_showing">
+        <item quantity="one">У розділі «Зараз у тренді» показано <xliff:g id="count">%1$d</xliff:g> знайдену назву.</item>
+        <item quantity="few">У розділі «Зараз у тренді» показано <xliff:g id="count">%1$d</xliff:g> знайдені назви.</item>
+        <item quantity="many">У розділі «Зараз у тренді» показано <xliff:g id="count">%1$d</xliff:g> знайдених назв.</item>
+        <item quantity="other">У розділі «Зараз у тренді» показано <xliff:g id="count">%1$d</xliff:g> знайдених назв.</item>
+    </plurals>
+    <plurals name="settings_trending_status_showing_refresh_failed">
+        <item quantity="one">У розділі «Зараз у тренді» показано <xliff:g id="count">%1$d</xliff:g> назву з останнього успішного оновлення.</item>
+        <item quantity="few">У розділі «Зараз у тренді» показано <xliff:g id="count">%1$d</xliff:g> назви з останнього успішного оновлення.</item>
+        <item quantity="many">У розділі «Зараз у тренді» показано <xliff:g id="count">%1$d</xliff:g> назв з останнього успішного оновлення.</item>
+        <item quantity="other">У розділі «Зараз у тренді» показано <xliff:g id="count">%1$d</xliff:g> назв з останнього успішного оновлення.</item>
+    </plurals>
+    <string name="home_trending_movie">Фільм</string>
+    <string name="home_trending_series">Серіал</string>
+    <string name="home_trending_provider_match">Збіг у провайдера</string>
+    <string name="home_trending_why_label">ЧОМУ ПОКАЗАНО ЦЕЙ МАТЕРІАЛ</string>
+    <string name="home_trending_reason_title">Позиція в рейтингу TMDB: №<xliff:g id="rank">%1$d</xliff:g> <xliff:g id="media_type">%2$s</xliff:g> + збіг у провайдера</string>
+    <string name="home_trending_reason_preferred">Вибрана версія провайдера мовою <xliff:g id="language">%1$s</xliff:g> має пріоритет над версіями іншими мовами.</string>
+    <string name="home_trending_reason_english">Відповідної версії провайдера мовою <xliff:g id="language">%1$s</xliff:g> не знайдено, тому вибрано версію англійською.</string>
+    <string name="home_trending_reason_untagged">Відповідної мовної мітки <xliff:g id="language">%1$s</xliff:g> або англійської мови не знайдено, тому вибрано версію провайдера без мовної мітки.</string>
+    <string name="home_trending_reason_other">Вибрано найбільш відповідну доступну для перегляду версію провайдера, оскільки версії бажаною та англійською мовами недоступні.</string>
+    <plurals name="home_trending_seasons">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> сезон</item>
+        <item quantity="few"><xliff:g id="count">%1$d</xliff:g> сезони</item>
+        <item quantity="many"><xliff:g id="count">%1$d</xliff:g> сезонів</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> сезонів</item>
+    </plurals>
+    <string name="home_trending_play">Дивитися</string>
+    <string name="home_trending_open_episodes">Відкрити серії</string>
+    <string name="home_trending_trailer">Трейлер</string>
+    <string name="home_trending_more_details">Детальніше</string>
+    <string name="home_trending_all_versions">Усі версії</string>
+    <string name="home_trending_why_menu">Чому тут цей фільм або серіал</string>
+    <string name="home_trending_pause">Пауза</string>
+    <string name="home_trending_unavailable">Ця версія більше недоступна</string>
+    <string name="recording_notification_title">Триває запис</string>
+    <string name="recording_failed_no_space">Зупинено: немає вільного місця</string>
+    <string name="recording_failed_no_connection">У провайдера немає вільних підключень</string>
+    <string name="recording_failed_clash">Підключення зайняв інший запис</string>
+    <string name="recording_failed_network">З\'єднання втрачено</string>
+    <string name="recording_failed_unavailable">Не вдалося відтворити канал</string>
+    <string name="recording_failed_channel_gone">Цього каналу більше немає у вашому плейлисті</string>
+    <string name="recording_failed_unknown">Запис не виконано</string>
+    <string name="recording_title">Записи</string>
+    <string name="recording_empty">Записів поки що немає. Натисніть «Записати» біля передачі в телегіді або утримуйте канал, щоб записати його чи запланувати час.</string>
+    <string name="recording_group_now">Записується зараз</string>
+    <string name="recording_group_scheduled">Заплановано</string>
+    <string name="recording_group_completed">Записано</string>
+    <string name="recording_group_failed">Не вдалося</string>
+    <string name="recording_group_missed">Пропущено</string>
+    <string name="recording_record">Записати</string>
+    <string name="recording_stop">Зупинити запис</string>
+    <string name="recording_record_series">Записувати кожен показ</string>
+    <string name="recording_stop_series">Більше не записувати кожен показ</string>
+    <string name="recording_from_archive">Записати з архіву</string>
+    <string name="recording_schedule">Запланувати запис…</string>
+    <string name="recording_schedule_hint">Виберіть день, початок і кінець. Запис відбудеться, навіть якщо в каналу немає телегіда.</string>
+    <string name="recording_schedule_start">Початок</string>
+    <string name="recording_schedule_end">Кінець</string>
+    <string name="recording_schedule_next_day">наступний день</string>
+    <string name="recording_schedule_past">Цей час уже минув</string>
+    <string name="recording_scheduled_for">Запишеться <xliff:g id="time">%1$s</xliff:g></string>
+    <string name="recording_badge">REC</string>
+    <string name="recording_pill_line">Триває запис: <xliff:g id="title">%1$s</xliff:g></string>
+    <string name="recording_clash_with">Перетинається з <xliff:g id="programme">%1$s</xliff:g></string>
+    <string name="recording_settings_group">Запис</string>
+    <string name="settings_recording_reserve">Залишати одне підключення для перегляду</string>
+    <string name="settings_recording_reserve_description">Записи залишають одне підключення провайдера вільним, щоб завжди була можливість дивитися ефір. Вимкніть, щоб записувати на всіх.</string>
+    <string name="settings_recording_pre_roll">Починати раніше</string>
+    <string name="settings_recording_pre_roll_description">Починати за стільки до вказаного часу початку, щоб телегід із похибкою не зрізав початок передачі.</string>
+    <string name="settings_recording_post_roll">Продовжувати після кінця</string>
+    <string name="settings_recording_post_roll_description">Продовжувати стільки після вказаного часу завершення, щоб передача, яка затягнулася, не обривалася.</string>
+    <string name="settings_recording_timers_inexact">Цей пристрій не дозволяє SkMate IPTV встановлювати точні будильники, тому запис може початися на кілька хвилин пізніше. Записи стартують раніше, щоб це компенсувати.</string>
+    <plurals name="recording_minutes">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> хвилина</item>
+        <item quantity="few"><xliff:g id="count">%1$d</xliff:g> хвилини</item>
+        <item quantity="many"><xliff:g id="count">%1$d</xliff:g> хвилин</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> хвилин</item>
+    </plurals>
+    <string name="recording_failed_encrypted">Цей канал зашифровано, запис неможливий</string>
+    <string name="recording_failed_drm">Канал захищено, запис недоступний</string>
+    <string name="recording_failed_metered">Не записано через мобільний інтернет</string>
+    <string name="recording_card_empty_title">Записів поки що немає</string>
+    <string name="recording_card_body">Виберіть передачу в телегіді й натисніть «Записати» або утримуйте канал і заплануйте час. Запис з\'явиться тут, навіть поки ви дивитеся щось інше.</string>
+    <string name="recording_open_guide">Відкрити телегід</string>
+    <plurals name="recording_card_count">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> запис</item>
+        <item quantity="few"><xliff:g id="count">%1$d</xliff:g> записи</item>
+        <item quantity="many"><xliff:g id="count">%1$d</xliff:g> записів</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> записів</item>
+    </plurals>
+    <string name="settings_recording_mobile_data">Записувати через мобільний інтернет</string>
+    <string name="settings_record_watching">Записувати те, що дивлюся</string>
+    <string name="settings_record_watching_description">Додає в плеєр кнопку запису, яка зберігає канал, що ви дивитеся. Канал завантажується окремо, тому під час запису зайнято одне з підключень провайдера, і запис триває після перемикання каналу або виходу з плеєра.</string>
+    <string name="settings_record_watching_warning_title">Лише одне підключення</string>
+    <string name="settings_record_watching_warning_description">Запис завантажує канал удруге, тому займає ще одне підключення провайдера. В обліковому записі, де дозволено лише одне, запис під час перегляду буде відхилено. Після запуску він триває самостійно — перемкніть канал або вийдіть із плеєра, і запис продовжиться до кінця передачі чи поки ви не зупините його в «Записах».</string>
+    <string name="settings_record_watching_keep_off">Залишити вимкненим</string>
+    <string name="settings_record_watching_turn_on">Увімкнути</string>
+    <string name="player_recording_conflict">Ваш провайдер дозволяє лише один потік одночасно, і його займає запис.</string>
+    <string name="player_keep_watching_stop_recording">Продовжити перегляд (зупинить запис)</string>
+    <string name="sports_channel_goal_alerts">Сповіщення про голи</string>
+    <string name="sports_channel_live_match">Матч в ефірі</string>
+    <string name="sports_channel_match_reminders">Нагадування про матчі</string>
+    <string name="sports_score_line"><xliff:g id="home">%1$s</xliff:g> <xliff:g id="home_score">%2$s</xliff:g>–<xliff:g id="away_score">%3$s</xliff:g> <xliff:g id="away">%4$s</xliff:g></string>
+    <string name="sports_pair"><xliff:g id="home">%1$s</xliff:g> – <xliff:g id="away">%2$s</xliff:g></string>
+    <string name="sports_alert_goal">⚽ Гол! <xliff:g id="score">%1$s</xliff:g></string>
+    <string name="sports_alert_wicket">Вікет! <xliff:g id="score">%1$s</xliff:g></string>
+    <string name="sports_alert_red_card">Червона картка · <xliff:g id="score">%1$s</xliff:g></string>
+    <string name="sports_alert_half_time">Перерва · <xliff:g id="score">%1$s</xliff:g></string>
+    <string name="sports_alert_full_time">Кінець матчу · <xliff:g id="score">%1$s</xliff:g></string>
+    <string name="sports_alert_kickoff">Початок матчу · <xliff:g id="match">%1$s</xliff:g></string>
+    <string name="sports_alert_postponed">Перенесено · <xliff:g id="match">%1$s</xliff:g></string>
+    <string name="sports_alert_cancelled">Скасовано · <xliff:g id="match">%1$s</xliff:g></string>
+    <string name="sports_alert_corrected">Рахунок виправлено · <xliff:g id="score">%1$s</xliff:g></string>
+    <string name="sports_alert_detail"><xliff:g id="what">%1$s</xliff:g> · <xliff:g id="competition">%2$s</xliff:g></string>
+    <plurals name="sports_reminder_title">
+        <item quantity="one">Початок через <xliff:g id="minutes">%1$d</xliff:g> хв: <xliff:g id="match">%2$s</xliff:g></item>
+        <item quantity="few">Початок через <xliff:g id="minutes">%1$d</xliff:g> хв: <xliff:g id="match">%2$s</xliff:g></item>
+        <item quantity="many">Початок через <xliff:g id="minutes">%1$d</xliff:g> хв: <xliff:g id="match">%2$s</xliff:g></item>
+        <item quantity="other">Початок через <xliff:g id="minutes">%1$d</xliff:g> хв: <xliff:g id="match">%2$s</xliff:g></item>
+    </plurals>
+    <string name="sports_reminder_on">На <xliff:g id="channel">%1$s</xliff:g></string>
+    <plurals name="sports_reminder_on_more">
+        <item quantity="one">На <xliff:g id="channel">%1$s</xliff:g> і ще <xliff:g id="count">%2$d</xliff:g></item>
+        <item quantity="few">На <xliff:g id="channel">%1$s</xliff:g> і ще <xliff:g id="count">%2$d</xliff:g></item>
+        <item quantity="many">На <xliff:g id="channel">%1$s</xliff:g> і ще <xliff:g id="count">%2$d</xliff:g></item>
+        <item quantity="other">На <xliff:g id="channel">%1$s</xliff:g> і ще <xliff:g id="count">%2$d</xliff:g></item>
+    </plurals>
+    <string name="sports_action_stop_updates">Зупинити оновлення</string>
+    <string name="sports_title">Спорт</string>
+    <plurals name="sports_hub_live">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> в ефірі</item>
+        <item quantity="few"><xliff:g id="count">%1$d</xliff:g> в ефірі</item>
+        <item quantity="many"><xliff:g id="count">%1$d</xliff:g> в ефірі</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> в ефірі</item>
+    </plurals>
+    <plurals name="sports_hub_matches">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> матч</item>
+        <item quantity="few"><xliff:g id="count">%1$d</xliff:g> матчі</item>
+        <item quantity="many"><xliff:g id="count">%1$d</xliff:g> матчів</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> матчів</item>
+    </plurals>
+    <string name="sports_scores_espn">Рахунок: ESPN</string>
+    <string name="sports_my_teams">Мої команди</string>
+    <string name="sports_live_now">Зараз в ефірі</string>
+    <string name="sports_not_on_channels">Немає на ваших каналах</string>
+    <string name="sports_on_channels_now">Спорт на ваших каналах зараз</string>
+    <string name="sports_on_channels_now_mobile">Спорт на ваших каналах</string>
+    <string name="sports_on_channels_now_hint">З вашої телепрограми — включно з видами спорту, яких немає в ESPN</string>
+    <string name="sports_starting_soon">Незабаром початок</string>
+    <string name="sports_hint_match_page">Сторінка матчу</string>
+    <string name="sports_hint_follow_remind">Стежити · Нагадати</string>
+    <string name="sports_reminder_set">Нагадування</string>
+    <string name="sports_until">до <xliff:g id="time">%1$s</xliff:g></string>
+    <string name="sports_set">Сет <xliff:g id="set">%1$d</xliff:g></string>
+    <string name="sports_overs"><xliff:g id="overs">%1$s</xliff:g> ов.</string>
+    <string name="sports_empty_nothing">Сьогодні немає матчів у тому, за чим ви стежите</string>
+    <string name="sports_empty_unreachable">Рахунок зараз недоступний. Ваші канали й далі працюють.</string>
+    <string name="sports_paused">Рахунок призупинено — повтор через кілька хвилин</string>
+    <string name="sports_sport_soccer">Футбол</string>
+    <string name="sports_sport_basketball">Баскетбол</string>
+    <string name="sports_sport_tennis">Теніс</string>
+    <string name="sports_sport_cricket">Крикет</string>
+    <string name="sports_sport_hockey">Хокей</string>
+    <string name="sports_sport_football">NFL</string>
+    <string name="sports_sport_mma">MMA</string>
+    <string name="sports_sport_baseball">Бейсбол</string>
+    <string name="sports_sport_golf">Гольф</string>
+    <string name="sports_sport_rugby">Регбі</string>
+    <string name="sports_sport_rugby_league">Регбіліг</string>
+    <string name="sports_sport_aussie_rules">Австралійський футбол</string>
+    <string name="sports_sport_volleyball">Волейбол</string>
+    <string name="sports_sport_lacrosse">Лакрос</string>
+    <string name="sports_sport_handball">Гандбол</string>
+    <string name="sports_sport_motorsport">Автоспорт</string>
+    <string name="sports_sport_darts">Дартс</string>
+    <string name="sports_sport_snooker">Снукер</string>
+    <string name="sports_sport_cycling">Велоспорт</string>
+    <string name="sports_sport_combat">Єдиноборства</string>
+    <string name="sports_sport_american_football">Американський футбол</string>
+    <string name="sports_sport_athletics">Легка атлетика</string>
+    <string name="sports_sport_winter">Зимові види спорту</string>
+    <string name="sports_sport_other">Спорт</string>
+    <string name="sports_tab_timeline">Хроніка</string>
+    <string name="sports_tab_stats">Статистика</string>
+    <string name="sports_tab_lineups">Склади</string>
+    <string name="sports_tab_table">Таблиця</string>
+    <string name="sports_following">Ви стежите</string>
+    <string name="sports_follow">Стежити</string>
+    <string name="sports_event_goal">Гол · <xliff:g id="player">%1$s</xliff:g></string>
+    <string name="sports_event_own_goal">Автогол · <xliff:g id="player">%1$s</xliff:g></string>
+    <string name="sports_event_penalty">Пенальті · <xliff:g id="player">%1$s</xliff:g></string>
+    <string name="sports_event_yellow">Жовта картка · <xliff:g id="player">%1$s</xliff:g></string>
+    <string name="sports_event_red">Червона картка · <xliff:g id="player">%1$s</xliff:g></string>
+    <string name="sports_event_sub">Заміна · <xliff:g id="player_on">%1$s</xliff:g> ↔ <xliff:g id="player_off">%2$s</xliff:g></string>
+    <string name="sports_event_assist">пас <xliff:g id="player">%1$s</xliff:g></string>
+    <string name="sports_event_wicket">Вікет · <xliff:g id="player">%1$s</xliff:g></string>
+    <string name="sports_event_kickoff">Початок матчу</string>
+    <string name="sports_event_half_time">Перерва</string>
+    <string name="sports_event_full_time">Кінець матчу</string>
+    <string name="sports_stat_red_cards">Червоні картки</string>
+    <string name="sports_watch_live">Дивитися в ефірі</string>
+    <plurals name="sports_watch_live_count">
+        <item quantity="one">Дивитися в ефірі · <xliff:g id="count">%1$d</xliff:g> канал</item>
+        <item quantity="few">Дивитися в ефірі · <xliff:g id="count">%1$d</xliff:g> канали</item>
+        <item quantity="many">Дивитися в ефірі · <xliff:g id="count">%1$d</xliff:g> каналів</item>
+        <item quantity="other">Дивитися в ефірі · <xliff:g id="count">%1$d</xliff:g> каналів</item>
+    </plurals>
+    <string name="sports_language_first">Спочатку <xliff:g id="language">%1$s</xliff:g> · з налаштувань</string>
+    <string name="sports_any_country">Будь-яка країна</string>
+    <string name="sports_reason_guide">Програма: <xliff:g id="programme">%1$s</xliff:g></string>
+    <string name="sports_reason_event">Канал події · у назві обидві команди</string>
+    <string name="sports_reason_pick">Ваш вибір для <xliff:g id="competition">%1$s</xliff:g></string>
+    <string name="sports_reason_likely">Зазвичай показує <xliff:g id="competition">%1$s</xliff:g></string>
+    <string name="sports_confirmed">Підтверджено програмою</string>
+    <plurals name="sports_hidden">
+        <item quantity="one">+ <xliff:g id="count">%1$d</xliff:g> приховано фільтрами</item>
+        <item quantity="few">+ <xliff:g id="count">%1$d</xliff:g> приховано фільтрами</item>
+        <item quantity="many">+ <xliff:g id="count">%1$d</xliff:g> приховано фільтрами</item>
+        <item quantity="other">+ <xliff:g id="count">%1$d</xliff:g> приховано фільтрами</item>
+    </plurals>
+    <string name="sports_watch_full_screen">Дивитися на весь екран</string>
+    <string name="sports_preview_another">Перегляд іншого каналу</string>
+    <string name="sports_always_use">Завжди для <xliff:g id="competition">%1$s</xliff:g></string>
+    <string name="sports_filter_title">Фільтр каналів</string>
+    <string name="sports_showing_of">Показано <xliff:g id="shown">%1$d</xliff:g> із <xliff:g id="total">%2$d</xliff:g></string>
+    <string name="sports_filter_country">Країна</string>
+    <string name="sports_filter_match">Матч</string>
+    <string name="sports_unknown">Невідомо</string>
+    <string name="sports_any">Будь-яке</string>
+    <string name="sports_all_playlists">Усі плейлисти</string>
+    <string name="sports_quality_hd">HD і вище</string>
+    <string name="sports_quality_fhd">FHD і вище</string>
+    <string name="sports_quality_uhd">Лише 4K</string>
+    <string name="sports_only_confirmed">Лише канали, підтверджені програмою</string>
+    <string name="sports_only_confirmed_description">Приховати «імовірні» та запам\'ятовані канали</string>
+    <string name="sports_only_confirmed_mobile">Лише підтверджені</string>
+    <string name="sports_remember_filters">Запам\'ятати фільтри для всіх матчів</string>
+    <string name="sports_remember_filters_description">Зберігається в Налаштування → Спорт для цього профілю</string>
+    <string name="sports_remember_filters_mobile">Запам\'ятати для всіх матчів</string>
+    <plurals name="sports_show_channels">
+        <item quantity="one">Показати <xliff:g id="count">%1$d</xliff:g> канал</item>
+        <item quantity="few">Показати <xliff:g id="count">%1$d</xliff:g> канали</item>
+        <item quantity="many">Показати <xliff:g id="count">%1$d</xliff:g> каналів</item>
+        <item quantity="other">Показати <xliff:g id="count">%1$d</xliff:g> каналів</item>
+    </plurals>
+    <string name="sports_filter_only_this">Лише цей</string>
+    <string name="sports_filter_toggle">Перемкнути</string>
+    <string name="sports_goal_toast">Гол команди, за якою ви стежите</string>
+    <string name="sports_switch">Перемкнути</string>
+    <string name="sports_other_channels">Інші канали</string>
+    <string name="sports_other_channels_count">Інші канали · <xliff:g id="count">%1$d</xliff:g></string>
+    <string name="sports_other_channels_title">Інші канали з цим матчем</string>
+    <string name="sports_playing_now">Зараз грає</string>
+    <string name="sports_switch_channel">Перемкнути канал</string>
+    <string name="sports_tab_fixtures">Календар</string>
+    <string name="sports_tab_results">Результати</string>
+    <string name="sports_tab_scores">Рахунок</string>
+    <string name="sports_tab_calendar">Розклад</string>
+    <string name="sports_tab_leagues">Ліги</string>
+    <string name="sports_previous_month">Попередній місяць</string>
+    <string name="sports_next_month">Наступний місяць</string>
+    <string name="sports_next">Далі: <xliff:g id="match">%1$s</xliff:g></string>
+    <string name="sports_next_badge">Далі</string>
+    <string name="sports_new_badge">Нове</string>
+    <string name="sports_no_table_series">Таблиці немає — серії змінюються щотижня</string>
+    <string name="sports_follow_league">Стежити за лігою</string>
+    <string name="sports_unfollow_league">Не стежити за лігою</string>
+    <string name="sports_no_matches_on"><xliff:g id="day">%1$s</xliff:g>: у ваших видах спорту матчів немає</string>
+    <string name="sports_nothing_on_day">У цей день нічого немає</string>
+    <string name="sports_nothing_in_sport"><xliff:g id="sport">%1$s</xliff:g>: у цей день нічого немає</string>
+    <string name="sports_change_leagues_hint">Додати або прибрати ліги можна в Налаштування → Спорт</string>
+    <string name="sports_loading_month">Завантаження: <xliff:g id="month">%1$s</xliff:g>…</string>
+    <string name="sports_offline_saved">Показано збережене <xliff:g id="time">%1$s</xliff:g> — ESPN недоступний</string>
+    <string name="sports_team_page">Сторінка команди</string>
+    <string name="sports_next_match">Наступний матч</string>
+    <string name="sports_last_five">Останні п\'ять</string>
+    <string name="sports_league_position">Місце в таблиці</string>
+    <string name="sports_in_my_teams">У «Моїх командах»</string>
+    <string name="sports_open_match_page">Відкрити сторінку матчу</string>
+    <string name="sports_open_team_page">Відкрити сторінку команди</string>
+    <string name="sports_my_teams_leagues">Ліги, у яких грають ваші команди</string>
+    <string name="sports_tab_drivers">Пілоти</string>
+    <string name="sports_tab_constructors">Конструктори</string>
+    <string name="sports_tab_races">Перегони</string>
+    <string name="sports_tab_rankings">Рейтинг</string>
+    <string name="sports_tab_matches">Матчі</string>
+    <string name="sports_next_race_weekend">Наступний гоночний вікенд</string>
+    <string name="sports_last_weekend">Минулі вихідні</string>
+    <string name="sports_session_practice_1">Практика 1</string>
+    <string name="sports_session_practice_2">Практика 2</string>
+    <string name="sports_session_practice_3">Практика 3</string>
+    <string name="sports_session_sprint_qualifying">Кваліфікація спринту</string>
+    <string name="sports_session_qualifying">Кваліфікація</string>
+    <string name="sports_session_sprint">Спринт</string>
+    <string name="sports_session_race">Перегони</string>
+    <string name="sports_table_team">Команда</string>
+    <string name="sports_table_played">І</string>
+    <string name="sports_table_won">В</string>
+    <string name="sports_table_drawn">Н</string>
+    <string name="sports_table_lost">П</string>
+    <string name="sports_table_difference">РМ</string>
+    <string name="sports_table_points">О</string>
+    <string name="sports_table_form">Форма</string>
+    <string name="sports_this_matchday">Цей тур</string>
+    <string name="sports_settings_what">Що показувати</string>
+    <string name="sports_show_in_menu">Показувати «Спорт» у меню</string>
+    <string name="sports_show_in_menu_description">Увімкнено за замовчуванням, із плейлистом і без</string>
+    <string name="sports_leagues">Види спорту та ліги</string>
+    <plurals name="sports_league_count">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> ліга</item>
+        <item quantity="few"><xliff:g id="count">%1$d</xliff:g> ліги</item>
+        <item quantity="many"><xliff:g id="count">%1$d</xliff:g> ліг</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> ліг</item>
+    </plurals>
+    <string name="sports_spoiler_free">Без спойлерів</string>
+    <string name="sports_spoiler_free_description">Приховувати рахунок, доки не натиснете на ньому OK</string>
+    <string name="sports_spoiler_free_description_mobile">Натисніть на рахунок, щоб побачити його</string>
+    <string name="sports_settings_watching">Перегляд</string>
+    <string name="sports_languages">Бажані мови коментарів</string>
+    <string name="sports_languages_mobile">Мови коментарів</string>
+    <string name="sports_languages_description">Першими в «Дивитися в ефірі»</string>
+    <string name="sports_countries">Бажані країни</string>
+    <string name="sports_countries_description">За префіксами каналів, наприклад «DE|»</string>
+    <string name="sports_picture_description">Приховувати канали нижче цієї якості</string>
+    <string name="sports_settings_while_watching">Під час перегляду</string>
+    <string name="sports_score_info_bar">Рахунок на інфопанелі</string>
+    <string name="sports_score_info_bar_description">Видимий лише коли панель відкрита, щоб не видати гол</string>
+    <string name="sports_score_info_bar_description_mobile">Лише при відкритій панелі</string>
+    <string name="sports_goal_alerts_description">Для моїх команд, поки дивлюся інше</string>
+    <string name="sports_match_reminders_description">До початку, із найкращим каналом</string>
+    <string name="sports_remembered_channels">Запам\'ятовані канали</string>
+    <string name="sports_remembered_one"><xliff:g id="competition">%1$s</xliff:g> → <xliff:g id="channel">%2$s</xliff:g></string>
+    <plurals name="sports_remembered_summary">
+        <item quantity="one"><xliff:g id="competition">%1$s</xliff:g> → <xliff:g id="channel">%2$s</xliff:g> · ще <xliff:g id="count">%3$d</xliff:g></item>
+        <item quantity="few"><xliff:g id="competition">%1$s</xliff:g> → <xliff:g id="channel">%2$s</xliff:g> · ще <xliff:g id="count">%3$d</xliff:g></item>
+        <item quantity="many"><xliff:g id="competition">%1$s</xliff:g> → <xliff:g id="channel">%2$s</xliff:g> · ще <xliff:g id="count">%3$d</xliff:g></item>
+        <item quantity="other"><xliff:g id="competition">%1$s</xliff:g> → <xliff:g id="channel">%2$s</xliff:g> · ще <xliff:g id="count">%3$d</xliff:g></item>
+    </plurals>
+    <string name="sports_show_likely">Показувати «імовірні» канали</string>
+    <string name="sports_show_likely_description">Спортивні канали без підтвердження в програмі</string>
+    <string name="sports_settings_data">Дані</string>
+    <string name="sports_live_refresh">Оновлення в ефірі</string>
+    <string name="sports_live_refresh_description">Лише поки відкритий екран спорту або рахунок</string>
+    <string name="sports_about">Про спортивні дані</string>
+    <string name="sports_about_summary">Рахунок: ESPN · канали: ваш плейлист і програма</string>
+    <string name="sports_alerts_when_closed">Сповіщення при закритому SkMate IPTV</string>
+    <string name="sports_alerts_when_closed_description">Один раз запитає дозвіл на сповіщення</string>
+    <string name="sports_alert_me_about">Сповіщати про</string>
+    <string name="sports_kind_goals">Голи та вікети</string>
+    <string name="sports_kind_kickoff_full_time">Початок і кінець</string>
+    <string name="sports_alerts_for">Для</string>
+    <string name="sports_followed_leagues">Відстежувані ліги</string>
+    <string name="sports_followed_leagues_description">Кожен матч, а їх може бути багато</string>
+    <string name="sports_live_card">Картка рахунку в ефірі</string>
+    <string name="sports_live_card_offer">Пропонувати картку рахунку</string>
+    <string name="sports_live_card_description">Оновлюється кожні 30 с до кінця матчу; запускається зі сторінки матчу</string>
+    <string name="sports_alerts_footnote">Коли SkMate IPTV закрито, сповіщення зазвичай надходять протягом хвилини. Якщо телефон довго лежить нерухомо з вимкненим екраном, Android може затримати їх приблизно до 15 хвилин. Картку рахунку він не затримує.</string>
+    <string name="sports_search_teams">Пошук команд, гравців, ліг</string>
+    <string name="sports_suggested">Пропозиції на основі ваших переглядів</string>
+    <plurals name="sports_watched_matches">
+        <item quantity="one">Ви дивилися <xliff:g id="count">%1$d</xliff:g> їхній матч</item>
+        <item quantity="few">Ви дивилися <xliff:g id="count">%1$d</xliff:g> їхні матчі</item>
+        <item quantity="many">Ви дивилися <xliff:g id="count">%1$d</xliff:g> їхніх матчів</item>
+        <item quantity="other">Ви дивилися <xliff:g id="count">%1$d</xliff:g> їхніх матчів</item>
+    </plurals>
+    <string name="sports_league_label">Ліга</string>
+    <string name="sports_no_playlist_title">Додайте плейлист, щоб дивитися матчі</string>
+    <string name="sports_no_playlist_body">Рахунок, таблиці та сповіщення працюють і без нього. З плейлистом SkMate IPTV знайде всі канали, які показують цей матч.</string>
+    <string name="sports_add_playlist">Додати плейлист</string>
+    <string name="sports_home_row">Спорт в ефірі</string>
+    <string name="sports_home_row_description">Відстежувані матчі, поки якийсь триває або ось-ось почнеться</string>
+    <string name="sports_empty_nothing_followed">Види спорту та ліги ще не вибрано</string>
+    <string name="sports_empty_choose_in">Виберіть їх у розділі Налаштування → Додаток → Спорт → Види спорту та ліги.</string>
+    <string name="sports_load_time_warning">Що більше видів спорту та ліг ви виберете, то довше триватиме завантаження й побудова.</string>
+    <string name="sports_sport_buttons">Кнопки видів спорту</string>
+    <string name="sports_sport_buttons_mine">Мої види спорту</string>
+    <string name="sports_sport_buttons_all">Усі види спорту</string>
+    <string name="sports_sport_buttons_description">Мої види спорту: лише вибране. Усі види спорту: усі ліги, відомі SkMate IPTV, — завантаження триватиме довше.</string>
+    <string name="sports_auto_rebuild">Автоперебудова</string>
+    <string name="sports_auto_rebuild_description">Як часто рахунок, подробиці матчів і таблиці завантажуються заново автоматично</string>
+    <plurals name="sports_auto_rebuild_hours">
+        <item quantity="one">Кожну <xliff:g id="count">%1$d</xliff:g> годину</item>
+        <item quantity="few">Кожні <xliff:g id="count">%1$d</xliff:g> години</item>
+        <item quantity="many">Кожні <xliff:g id="count">%1$d</xliff:g> годин</item>
+        <item quantity="other">Кожні <xliff:g id="count">%1$d</xliff:g> годин</item>
+    </plurals>
+    <string name="sports_auto_rebuild_app_start">При кожному запуску додатка</string>
+    <string name="sports_calendar_refresh">Оновлення розкладу</string>
+    <string name="sports_calendar_refresh_description">Як часто збережені місяці завантажуються заново</string>
+    <plurals name="sports_calendar_refresh_days">
+        <item quantity="one">Кожен <xliff:g id="count">%1$d</xliff:g> день</item>
+        <item quantity="few">Кожні <xliff:g id="count">%1$d</xliff:g> дні</item>
+        <item quantity="many">Кожні <xliff:g id="count">%1$d</xliff:g> днів</item>
+        <item quantity="other">Кожні <xliff:g id="count">%1$d</xliff:g> днів</item>
+    </plurals>
+    <string name="sports_find_channels">Знайти канали</string>
+    <string name="sports_find_channels_description">Шукає цей матч у вашій телепрограмі та назвах каналів. У великому плейлисті це може зайняти деякий час.</string>
+    <string name="sports_finding_channels">Пошук на ваших каналах…</string>
+    <string name="sports_strict_filter">Сувора фільтрація</string>
+    <string name="sports_strict_filter_description">Увімк.: показуються лише канали, що пройшли фільтри. Вимк.: показуються всі канали, відповідні — першими.</string>
+    <string name="sports_rebuilding">Перебудова спорту…</string>
+    <string name="sports_rebuild_failed">Не вдалося оновити спортивні дані</string>
+    <string name="sports_refresh_data_now">Оновити спортивні дані зараз</string>
+    <string name="sports_last_updated">Останнє оновлення: <xliff:g id="time">%1$s</xliff:g></string>
+    <string name="sports_find_channels_from">Канали можна знайти з <xliff:g id="time">%1$s</xliff:g>, за 30 хвилин до початку матчу.</string>
+    <string name="sports_find_channels_ended">Матч завершився, шукати канали не потрібно.</string>
+    <string name="sports_tab_broadcasts">Трансляції</string>
+    <string name="sports_broadcasts_guide">У вашій телепрограмі</string>
+    <string name="sports_broadcasts_espn">За даними ESPN (лише США)</string>
+    <string name="sports_broadcasts_find_first">Натисніть «Знайти канали», щоб побачити канали з телепрограми з цим матчем.</string>
+    <string name="sports_broadcasts_none">Немає даних</string>
+    <string name="sports_move_instructions">▲/▼ вибір · OK взяти або покласти · Наприкінці «Зберегти»</string>
+    <string name="live_screen_title">Ваші канали</string>
+    <string name="live_sort_title">Сортування каналів</string>
+    <string name="live_sort_alpha_desc">Я–А</string>
+    <string name="live_sort_alpha_desc_hint">Від Я до А</string>
+    <string name="live_sort_alpha_hint">Від А до Я</string>
+    <string name="live_sort_number">За номером</string>
+    <string name="live_sort_number_hint">Як на кнопках пульта: 1, 2, 3…</string>
+    <string name="live_sort_recent">Нещодавні</string>
+    <string name="live_sort_recent_hint">Спочатку ті, які дивилися останніми</string>
+    <string name="live_more_title">Ще</string>
+    <string name="live_fix_guide">Виправити телегід</string>
+    <string name="live_fix_guide_hint">Знайти програму для каналів без неї</string>
+    <string name="live_fix_guide_running">Підбираємо програму…</string>
+    <string name="live_fix_guide_none">Нових збігів немає: телегід уже підібрано або ще не завантажено</string>
+    <plurals name="live_fix_guide_done">
+        <item quantity="one">Підібрали програму для <xliff:g id="count">%1$d</xliff:g> каналу</item>
+        <item quantity="few">Підібрали програму для <xliff:g id="count">%1$d</xliff:g> каналів</item>
+        <item quantity="many">Підібрали програму для <xliff:g id="count">%1$d</xliff:g> каналів</item>
+        <item quantity="other">Підібрали програму для <xliff:g id="count">%1$d</xliff:g> каналу</item>
+    </plurals>
+    <string name="live_pick_now">Зараз іде: <xliff:g id="what">%1$s</xliff:g></string>
+    <string name="live_pick_sport">спорт</string>
+    <string name="live_pick_movies">кіно</string>
+    <string name="live_pick_news">новини</string>
+    <string name="live_pick_kids">дітям</string>
+    <string name="live_pick_hint">Канали, де це йде просто зараз</string>
+    <string name="live_pick_loading">Шукаємо в телепрограмі…</string>
+    <string name="live_pick_empty">Поки що порожньо. Спробуйте «Виправити телегід»</string>
+    <string name="live_mirror_switched">Увімкнули копію каналу: <xliff:g id="name">%1$s</xliff:g></string>
+    <string name="live_weak_network">Слабка мережа: збільшили запас буфера на <xliff:g id="secs">%1$d</xliff:g> с, щоб зображення не переривалося</string>
+    <string name="live_cleanup">Приховати повтори</string>
+    <string name="live_cleanup_hint">Одне й те саме посилання в списку двічі</string>
+    <string name="live_cleanup_title">Приховати повторів: <xliff:g id="count">%1$d</xliff:g></string>
+    <string name="live_cleanup_body">Ці канали відкриваються за тим самим посиланням, що й інші у списку. Перший залишиться, решту буде приховано. Повернути їх можна в налаштуваннях списку каналів.</string>
+    <string name="live_cleanup_confirm">Приховати</string>
+    <string name="live_cleanup_none">Повторів у списку немає</string>
+    <string name="live_cleanup_done">Приховано повторів: <xliff:g id="count">%1$d</xliff:g></string>
+    <string name="live_no_playlist">До цього профілю не підключено плейлист. Додайте його в налаштуваннях</string>
+    <string name="welcome_telegram_title">Наш чат у Telegram</string>
+    <string name="welcome_telegram_body">Новини додатка, допомога та спілкування з іншими глядачами. Поставте запитання, повідомте про помилку або запропонуйте ідею. Знайдіть нас у Telegram:</string>
+    <string name="welcome_telegram_ok">Зрозуміло, дякую</string>
+    <string name="welcome_telegram_never">Більше не нагадувати</string>
+    <string name="live_adult_open">Показати канали для дорослих</string>
+    <string name="live_adult_open_hint">PIN профілю або 0000</string>
+    <string name="live_adult_close">Приховати канали для дорослих</string>
+    <string name="live_adult_pin_title">PIN для каналів для дорослих</string>
+    <string name="live_adult_pin_wrong">Неправильний PIN</string>
+</resources>
