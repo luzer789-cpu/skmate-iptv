@@ -748,8 +748,9 @@ class LivePreviewEngine(
 
     fun setMaxVideoHeight(height: Int?) { maxVideoHeight = height }
     fun setTunnelingAllowed(@Suppress("UNUSED_PARAMETER") allowed: Boolean) {}
-    fun onAppBackgrounded() { player?.let { p -> ctlPost { p.pause() } } }
-    fun onAppForegrounded() { if (currentUrl != null) player?.let { p -> ctlPost { p.play() } } }
+        fun onAppBackgrounded() { stop() }
+    fun onAppForegrounded() {}
+
     fun discardBackgroundRestore() {}
 
     fun setMuted(m: Boolean) {
